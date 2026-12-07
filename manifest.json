@@ -1,9 +1,9 @@
 {
   "schema": 1,
-  "generatedAt": "2026-11-30T12:43:37.167Z",
+  "generatedAt": "2026-12-07T12:28:11.303Z",
   "file": "synergyMatrix.json",
-  "bytes": 2109703,
-  "sha256": "8682adad8d8281198e9af18eff74c7209af474ebda47b8f73436ca405387a0c7",
+  "bytes": 2109626,
+  "sha256": "3ba05577afc543a0f43959206acff402f1c0298088e6475260021705212aa26a",
   "heroesFile": "heroes.json",
   "heroesBytes": 39036,
   "heroesSha256": "c03ecb637729035aeaece7e59e32ee423a3b3343789c0d6b29891d8ae521c646",
@@ -11,10 +11,10 @@
   "heroWinrates": {
     "ready": false,
     "scope": "unfiltered",
-    "windowStart": "2026-11-23T00:00:00.000Z",
-    "windowEnd": "2026-11-30T00:00:00.000Z",
+    "windowStart": "2026-11-30T00:00:00.000Z",
+    "windowEnd": "2026-12-07T00:00:00.000Z",
     "requiredHours": 168,
-    "minimumHeroHours": 165,
+    "minimumHeroHours": 167,
     "heroesExpected": 127,
     "reason": "Incomplete hourly coverage"
   }
