@@ -1179,7 +1179,7 @@
       "Pusher"
     ],
     "icon_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/heroes/meepo_full.png",
-    "primaryAttribute": "agi"
+    "primaryAttribute": "all"
   },
   {
     "HeroId": 83,
@@ -1857,6 +1857,19 @@
       "kestrel",
       "bird"
     ]
+  },
+  {
+    "HeroId": 150,
+    "name": "Bex & Bogg",
+    "roles": [
+      "Initiator",
+      "Durable",
+      "Disabler",
+      "Support",
+      "Pusher"
+    ],
+    "icon_url": "https://cdn.cloudflare.steamstatic.com/apps/dota2/images/heroes/bex_full.png",
+    "primaryAttribute": "int"
   },
   {
     "HeroId": 155,
