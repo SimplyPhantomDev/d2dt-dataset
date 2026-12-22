@@ -1,1221 +1,9 @@
 {
   "schema": 1,
   "scope": "unfiltered",
-  "updatedAt": "2026-12-21T16:01:49.247Z",
+  "updatedAt": "2026-12-22T00:58:02.756Z",
   "retentionHours": 192,
   "records": [
-    {
-      "heroId": 1,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 7,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 10,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 11,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 14,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 15,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 16,
-      "hour": 1797177600,
-      "winCount": 3,
-      "matchCount": 4
-    },
-    {
-      "heroId": 17,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 19,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 20,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 21,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 22,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 23,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 25,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 26,
-      "hour": 1797177600,
-      "winCount": 3,
-      "matchCount": 4
-    },
-    {
-      "heroId": 27,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 28,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 30,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 31,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 32,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 38,
-      "hour": 1797177600,
-      "winCount": 2,
-      "matchCount": 2
-    },
-    {
-      "heroId": 39,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 41,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 42,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 43,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 44,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 46,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 47,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 48,
-      "hour": 1797177600,
-      "winCount": 2,
-      "matchCount": 2
-    },
-    {
-      "heroId": 49,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 50,
-      "hour": 1797177600,
-      "winCount": 4,
-      "matchCount": 5
-    },
-    {
-      "heroId": 51,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 52,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 53,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 54,
-      "hour": 1797177600,
-      "winCount": 2,
-      "matchCount": 2
-    },
-    {
-      "heroId": 55,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 56,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 57,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 59,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 60,
-      "hour": 1797177600,
-      "winCount": 3,
-      "matchCount": 4
-    },
-    {
-      "heroId": 62,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 63,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 64,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 65,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 67,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 68,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 69,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 76,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 77,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 79,
-      "hour": 1797177600,
-      "winCount": 2,
-      "matchCount": 2
-    },
-    {
-      "heroId": 85,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 86,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 87,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 88,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 93,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 97,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 3
-    },
-    {
-      "heroId": 99,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 100,
-      "hour": 1797177600,
-      "winCount": 2,
-      "matchCount": 2
-    },
-    {
-      "heroId": 101,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 102,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 104,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 106,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 108,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 109,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 110,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 112,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 114,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 2
-    },
-    {
-      "heroId": 119,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 2
-    },
-    {
-      "heroId": 120,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 121,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 128,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 135,
-      "hour": 1797177600,
-      "winCount": 1,
-      "matchCount": 1
-    },
-    {
-      "heroId": 138,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 150,
-      "hour": 1797177600,
-      "winCount": 0,
-      "matchCount": 1
-    },
-    {
-      "heroId": 1,
-      "hour": 1797181200,
-      "winCount": 110,
-      "matchCount": 205
-    },
-    {
-      "heroId": 2,
-      "hour": 1797181200,
-      "winCount": 221,
-      "matchCount": 555
-    },
-    {
-      "heroId": 3,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 51
-    },
-    {
-      "heroId": 4,
-      "hour": 1797181200,
-      "winCount": 39,
-      "matchCount": 65
-    },
-    {
-      "heroId": 5,
-      "hour": 1797181200,
-      "winCount": 173,
-      "matchCount": 412
-    },
-    {
-      "heroId": 6,
-      "hour": 1797181200,
-      "winCount": 76,
-      "matchCount": 147
-    },
-    {
-      "heroId": 7,
-      "hour": 1797181200,
-      "winCount": 159,
-      "matchCount": 273
-    },
-    {
-      "heroId": 8,
-      "hour": 1797181200,
-      "winCount": 55,
-      "matchCount": 136
-    },
-    {
-      "heroId": 9,
-      "hour": 1797181200,
-      "winCount": 86,
-      "matchCount": 198
-    },
-    {
-      "heroId": 10,
-      "hour": 1797181200,
-      "winCount": 48,
-      "matchCount": 101
-    },
-    {
-      "heroId": 11,
-      "hour": 1797181200,
-      "winCount": 95,
-      "matchCount": 212
-    },
-    {
-      "heroId": 12,
-      "hour": 1797181200,
-      "winCount": 63,
-      "matchCount": 126
-    },
-    {
-      "heroId": 13,
-      "hour": 1797181200,
-      "winCount": 17,
-      "matchCount": 37
-    },
-    {
-      "heroId": 14,
-      "hour": 1797181200,
-      "winCount": 217,
-      "matchCount": 450
-    },
-    {
-      "heroId": 15,
-      "hour": 1797181200,
-      "winCount": 22,
-      "matchCount": 45
-    },
-    {
-      "heroId": 16,
-      "hour": 1797181200,
-      "winCount": 87,
-      "matchCount": 150
-    },
-    {
-      "heroId": 17,
-      "hour": 1797181200,
-      "winCount": 50,
-      "matchCount": 103
-    },
-    {
-      "heroId": 18,
-      "hour": 1797181200,
-      "winCount": 65,
-      "matchCount": 137
-    },
-    {
-      "heroId": 19,
-      "hour": 1797181200,
-      "winCount": 35,
-      "matchCount": 76
-    },
-    {
-      "heroId": 20,
-      "hour": 1797181200,
-      "winCount": 52,
-      "matchCount": 109
-    },
-    {
-      "heroId": 21,
-      "hour": 1797181200,
-      "winCount": 190,
-      "matchCount": 482
-    },
-    {
-      "heroId": 22,
-      "hour": 1797181200,
-      "winCount": 66,
-      "matchCount": 135
-    },
-    {
-      "heroId": 23,
-      "hour": 1797181200,
-      "winCount": 189,
-      "matchCount": 540
-    },
-    {
-      "heroId": 25,
-      "hour": 1797181200,
-      "winCount": 226,
-      "matchCount": 623
-    },
-    {
-      "heroId": 26,
-      "hour": 1797181200,
-      "winCount": 133,
-      "matchCount": 263
-    },
-    {
-      "heroId": 27,
-      "hour": 1797181200,
-      "winCount": 81,
-      "matchCount": 158
-    },
-    {
-      "heroId": 28,
-      "hour": 1797181200,
-      "winCount": 26,
-      "matchCount": 55
-    },
-    {
-      "heroId": 29,
-      "hour": 1797181200,
-      "winCount": 47,
-      "matchCount": 101
-    },
-    {
-      "heroId": 30,
-      "hour": 1797181200,
-      "winCount": 91,
-      "matchCount": 201
-    },
-    {
-      "heroId": 31,
-      "hour": 1797181200,
-      "winCount": 59,
-      "matchCount": 116
-    },
-    {
-      "heroId": 32,
-      "hour": 1797181200,
-      "winCount": 82,
-      "matchCount": 138
-    },
-    {
-      "heroId": 33,
-      "hour": 1797181200,
-      "winCount": 19,
-      "matchCount": 41
-    },
-    {
-      "heroId": 34,
-      "hour": 1797181200,
-      "winCount": 48,
-      "matchCount": 84
-    },
-    {
-      "heroId": 35,
-      "hour": 1797181200,
-      "winCount": 314,
-      "matchCount": 846
-    },
-    {
-      "heroId": 36,
-      "hour": 1797181200,
-      "winCount": 48,
-      "matchCount": 114
-    },
-    {
-      "heroId": 37,
-      "hour": 1797181200,
-      "winCount": 36,
-      "matchCount": 65
-    },
-    {
-      "heroId": 38,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 57
-    },
-    {
-      "heroId": 39,
-      "hour": 1797181200,
-      "winCount": 61,
-      "matchCount": 125
-    },
-    {
-      "heroId": 40,
-      "hour": 1797181200,
-      "winCount": 119,
-      "matchCount": 282
-    },
-    {
-      "heroId": 41,
-      "hour": 1797181200,
-      "winCount": 54,
-      "matchCount": 121
-    },
-    {
-      "heroId": 42,
-      "hour": 1797181200,
-      "winCount": 80,
-      "matchCount": 142
-    },
-    {
-      "heroId": 43,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 53
-    },
-    {
-      "heroId": 44,
-      "hour": 1797181200,
-      "winCount": 116,
-      "matchCount": 212
-    },
-    {
-      "heroId": 45,
-      "hour": 1797181200,
-      "winCount": 22,
-      "matchCount": 57
-    },
-    {
-      "heroId": 46,
-      "hour": 1797181200,
-      "winCount": 38,
-      "matchCount": 71
-    },
-    {
-      "heroId": 47,
-      "hour": 1797181200,
-      "winCount": 59,
-      "matchCount": 119
-    },
-    {
-      "heroId": 48,
-      "hour": 1797181200,
-      "winCount": 77,
-      "matchCount": 158
-    },
-    {
-      "heroId": 49,
-      "hour": 1797181200,
-      "winCount": 34,
-      "matchCount": 76
-    },
-    {
-      "heroId": 50,
-      "hour": 1797181200,
-      "winCount": 127,
-      "matchCount": 313
-    },
-    {
-      "heroId": 51,
-      "hour": 1797181200,
-      "winCount": 17,
-      "matchCount": 30
-    },
-    {
-      "heroId": 52,
-      "hour": 1797181200,
-      "winCount": 13,
-      "matchCount": 26
-    },
-    {
-      "heroId": 53,
-      "hour": 1797181200,
-      "winCount": 34,
-      "matchCount": 83
-    },
-    {
-      "heroId": 54,
-      "hour": 1797181200,
-      "winCount": 61,
-      "matchCount": 119
-    },
-    {
-      "heroId": 55,
-      "hour": 1797181200,
-      "winCount": 83,
-      "matchCount": 235
-    },
-    {
-      "heroId": 56,
-      "hour": 1797181200,
-      "winCount": 58,
-      "matchCount": 97
-    },
-    {
-      "heroId": 57,
-      "hour": 1797181200,
-      "winCount": 50,
-      "matchCount": 91
-    },
-    {
-      "heroId": 58,
-      "hour": 1797181200,
-      "winCount": 20,
-      "matchCount": 43
-    },
-    {
-      "heroId": 59,
-      "hour": 1797181200,
-      "winCount": 23,
-      "matchCount": 54
-    },
-    {
-      "heroId": 60,
-      "hour": 1797181200,
-      "winCount": 32,
-      "matchCount": 68
-    },
-    {
-      "heroId": 61,
-      "hour": 1797181200,
-      "winCount": 37,
-      "matchCount": 68
-    },
-    {
-      "heroId": 62,
-      "hour": 1797181200,
-      "winCount": 21,
-      "matchCount": 62
-    },
-    {
-      "heroId": 63,
-      "hour": 1797181200,
-      "winCount": 52,
-      "matchCount": 104
-    },
-    {
-      "heroId": 64,
-      "hour": 1797181200,
-      "winCount": 46,
-      "matchCount": 90
-    },
-    {
-      "heroId": 65,
-      "hour": 1797181200,
-      "winCount": 18,
-      "matchCount": 49
-    },
-    {
-      "heroId": 66,
-      "hour": 1797181200,
-      "winCount": 14,
-      "matchCount": 32
-    },
-    {
-      "heroId": 67,
-      "hour": 1797181200,
-      "winCount": 53,
-      "matchCount": 97
-    },
-    {
-      "heroId": 68,
-      "hour": 1797181200,
-      "winCount": 69,
-      "matchCount": 131
-    },
-    {
-      "heroId": 69,
-      "hour": 1797181200,
-      "winCount": 20,
-      "matchCount": 52
-    },
-    {
-      "heroId": 70,
-      "hour": 1797181200,
-      "winCount": 88,
-      "matchCount": 260
-    },
-    {
-      "heroId": 71,
-      "hour": 1797181200,
-      "winCount": 122,
-      "matchCount": 357
-    },
-    {
-      "heroId": 72,
-      "hour": 1797181200,
-      "winCount": 189,
-      "matchCount": 544
-    },
-    {
-      "heroId": 73,
-      "hour": 1797181200,
-      "winCount": 22,
-      "matchCount": 48
-    },
-    {
-      "heroId": 74,
-      "hour": 1797181200,
-      "winCount": 197,
-      "matchCount": 535
-    },
-    {
-      "heroId": 75,
-      "hour": 1797181200,
-      "winCount": 59,
-      "matchCount": 112
-    },
-    {
-      "heroId": 76,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 62
-    },
-    {
-      "heroId": 77,
-      "hour": 1797181200,
-      "winCount": 28,
-      "matchCount": 62
-    },
-    {
-      "heroId": 78,
-      "hour": 1797181200,
-      "winCount": 14,
-      "matchCount": 33
-    },
-    {
-      "heroId": 79,
-      "hour": 1797181200,
-      "winCount": 28,
-      "matchCount": 56
-    },
-    {
-      "heroId": 80,
-      "hour": 1797181200,
-      "winCount": 8,
-      "matchCount": 17
-    },
-    {
-      "heroId": 81,
-      "hour": 1797181200,
-      "winCount": 22,
-      "matchCount": 45
-    },
-    {
-      "heroId": 82,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 47
-    },
-    {
-      "heroId": 83,
-      "hour": 1797181200,
-      "winCount": 12,
-      "matchCount": 25
-    },
-    {
-      "heroId": 84,
-      "hour": 1797181200,
-      "winCount": 85,
-      "matchCount": 169
-    },
-    {
-      "heroId": 85,
-      "hour": 1797181200,
-      "winCount": 63,
-      "matchCount": 137
-    },
-    {
-      "heroId": 86,
-      "hour": 1797181200,
-      "winCount": 112,
-      "matchCount": 222
-    },
-    {
-      "heroId": 87,
-      "hour": 1797181200,
-      "winCount": 35,
-      "matchCount": 79
-    },
-    {
-      "heroId": 88,
-      "hour": 1797181200,
-      "winCount": 52,
-      "matchCount": 97
-    },
-    {
-      "heroId": 89,
-      "hour": 1797181200,
-      "winCount": 11,
-      "matchCount": 20
-    },
-    {
-      "heroId": 90,
-      "hour": 1797181200,
-      "winCount": 77,
-      "matchCount": 197
-    },
-    {
-      "heroId": 91,
-      "hour": 1797181200,
-      "winCount": 25,
-      "matchCount": 52
-    },
-    {
-      "heroId": 92,
-      "hour": 1797181200,
-      "winCount": 20,
-      "matchCount": 40
-    },
-    {
-      "heroId": 93,
-      "hour": 1797181200,
-      "winCount": 73,
-      "matchCount": 135
-    },
-    {
-      "heroId": 94,
-      "hour": 1797181200,
-      "winCount": 15,
-      "matchCount": 29
-    },
-    {
-      "heroId": 95,
-      "hour": 1797181200,
-      "winCount": 202,
-      "matchCount": 593
-    },
-    {
-      "heroId": 96,
-      "hour": 1797181200,
-      "winCount": 8,
-      "matchCount": 33
-    },
-    {
-      "heroId": 97,
-      "hour": 1797181200,
-      "winCount": 106,
-      "matchCount": 193
-    },
-    {
-      "heroId": 98,
-      "hour": 1797181200,
-      "winCount": 141,
-      "matchCount": 382
-    },
-    {
-      "heroId": 99,
-      "hour": 1797181200,
-      "winCount": 48,
-      "matchCount": 94
-    },
-    {
-      "heroId": 100,
-      "hour": 1797181200,
-      "winCount": 31,
-      "matchCount": 62
-    },
-    {
-      "heroId": 101,
-      "hour": 1797181200,
-      "winCount": 73,
-      "matchCount": 142
-    },
-    {
-      "heroId": 102,
-      "hour": 1797181200,
-      "winCount": 81,
-      "matchCount": 144
-    },
-    {
-      "heroId": 103,
-      "hour": 1797181200,
-      "winCount": 14,
-      "matchCount": 26
-    },
-    {
-      "heroId": 104,
-      "hour": 1797181200,
-      "winCount": 326,
-      "matchCount": 731
-    },
-    {
-      "heroId": 105,
-      "hour": 1797181200,
-      "winCount": 96,
-      "matchCount": 204
-    },
-    {
-      "heroId": 106,
-      "hour": 1797181200,
-      "winCount": 24,
-      "matchCount": 47
-    },
-    {
-      "heroId": 107,
-      "hour": 1797181200,
-      "winCount": 16,
-      "matchCount": 36
-    },
-    {
-      "heroId": 108,
-      "hour": 1797181200,
-      "winCount": 18,
-      "matchCount": 33
-    },
-    {
-      "heroId": 109,
-      "hour": 1797181200,
-      "winCount": 36,
-      "matchCount": 67
-    },
-    {
-      "heroId": 110,
-      "hour": 1797181200,
-      "winCount": 18,
-      "matchCount": 40
-    },
-    {
-      "heroId": 111,
-      "hour": 1797181200,
-      "winCount": 74,
-      "matchCount": 170
-    },
-    {
-      "heroId": 112,
-      "hour": 1797181200,
-      "winCount": 30,
-      "matchCount": 67
-    },
-    {
-      "heroId": 113,
-      "hour": 1797181200,
-      "winCount": 115,
-      "matchCount": 266
-    },
-    {
-      "heroId": 114,
-      "hour": 1797181200,
-      "winCount": 121,
-      "matchCount": 223
-    },
-    {
-      "heroId": 119,
-      "hour": 1797181200,
-      "winCount": 33,
-      "matchCount": 75
-    },
-    {
-      "heroId": 120,
-      "hour": 1797181200,
-      "winCount": 9,
-      "matchCount": 28
-    },
-    {
-      "heroId": 121,
-      "hour": 1797181200,
-      "winCount": 70,
-      "matchCount": 114
-    },
-    {
-      "heroId": 123,
-      "hour": 1797181200,
-      "winCount": 202,
-      "matchCount": 586
-    },
-    {
-      "heroId": 126,
-      "hour": 1797181200,
-      "winCount": 120,
-      "matchCount": 291
-    },
-    {
-      "heroId": 128,
-      "hour": 1797181200,
-      "winCount": 82,
-      "matchCount": 259
-    },
-    {
-      "heroId": 129,
-      "hour": 1797181200,
-      "winCount": 139,
-      "matchCount": 392
-    },
-    {
-      "heroId": 131,
-      "hour": 1797181200,
-      "winCount": 74,
-      "matchCount": 151
-    },
-    {
-      "heroId": 135,
-      "hour": 1797181200,
-      "winCount": 100,
-      "matchCount": 255
-    },
-    {
-      "heroId": 136,
-      "hour": 1797181200,
-      "winCount": 76,
-      "matchCount": 206
-    },
-    {
-      "heroId": 137,
-      "hour": 1797181200,
-      "winCount": 61,
-      "matchCount": 117
-    },
-    {
-      "heroId": 138,
-      "hour": 1797181200,
-      "winCount": 150,
-      "matchCount": 442
-    },
-    {
-      "heroId": 145,
-      "hour": 1797181200,
-      "winCount": 102,
-      "matchCount": 260
-    },
-    {
-      "heroId": 150,
-      "hour": 1797181200,
-      "winCount": 476,
-      "matchCount": 1015
-    },
-    {
-      "heroId": 155,
-      "hour": 1797181200,
-      "winCount": 73,
-      "matchCount": 199
-    },
     {
       "heroId": 1,
       "hour": 1797220800,
@@ -130239,6 +129027,6918 @@
       "hour": 1797861600,
       "winCount": 152,
       "matchCount": 314
+    },
+    {
+      "heroId": 1,
+      "hour": 1797865200,
+      "winCount": 194,
+      "matchCount": 372
+    },
+    {
+      "heroId": 2,
+      "hour": 1797865200,
+      "winCount": 360,
+      "matchCount": 776
+    },
+    {
+      "heroId": 3,
+      "hour": 1797865200,
+      "winCount": 34,
+      "matchCount": 77
+    },
+    {
+      "heroId": 4,
+      "hour": 1797865200,
+      "winCount": 69,
+      "matchCount": 124
+    },
+    {
+      "heroId": 5,
+      "hour": 1797865200,
+      "winCount": 296,
+      "matchCount": 645
+    },
+    {
+      "heroId": 6,
+      "hour": 1797865200,
+      "winCount": 171,
+      "matchCount": 317
+    },
+    {
+      "heroId": 7,
+      "hour": 1797865200,
+      "winCount": 316,
+      "matchCount": 598
+    },
+    {
+      "heroId": 8,
+      "hour": 1797865200,
+      "winCount": 128,
+      "matchCount": 291
+    },
+    {
+      "heroId": 9,
+      "hour": 1797865200,
+      "winCount": 215,
+      "matchCount": 432
+    },
+    {
+      "heroId": 10,
+      "hour": 1797865200,
+      "winCount": 88,
+      "matchCount": 214
+    },
+    {
+      "heroId": 11,
+      "hour": 1797865200,
+      "winCount": 188,
+      "matchCount": 430
+    },
+    {
+      "heroId": 12,
+      "hour": 1797865200,
+      "winCount": 149,
+      "matchCount": 277
+    },
+    {
+      "heroId": 13,
+      "hour": 1797865200,
+      "winCount": 55,
+      "matchCount": 115
+    },
+    {
+      "heroId": 14,
+      "hour": 1797865200,
+      "winCount": 414,
+      "matchCount": 853
+    },
+    {
+      "heroId": 15,
+      "hour": 1797865200,
+      "winCount": 48,
+      "matchCount": 93
+    },
+    {
+      "heroId": 16,
+      "hour": 1797865200,
+      "winCount": 184,
+      "matchCount": 313
+    },
+    {
+      "heroId": 17,
+      "hour": 1797865200,
+      "winCount": 114,
+      "matchCount": 233
+    },
+    {
+      "heroId": 18,
+      "hour": 1797865200,
+      "winCount": 166,
+      "matchCount": 303
+    },
+    {
+      "heroId": 19,
+      "hour": 1797865200,
+      "winCount": 134,
+      "matchCount": 276
+    },
+    {
+      "heroId": 20,
+      "hour": 1797865200,
+      "winCount": 101,
+      "matchCount": 192
+    },
+    {
+      "heroId": 21,
+      "hour": 1797865200,
+      "winCount": 422,
+      "matchCount": 892
+    },
+    {
+      "heroId": 22,
+      "hour": 1797865200,
+      "winCount": 144,
+      "matchCount": 270
+    },
+    {
+      "heroId": 23,
+      "hour": 1797865200,
+      "winCount": 288,
+      "matchCount": 603
+    },
+    {
+      "heroId": 25,
+      "hour": 1797865200,
+      "winCount": 279,
+      "matchCount": 661
+    },
+    {
+      "heroId": 26,
+      "hour": 1797865200,
+      "winCount": 264,
+      "matchCount": 545
+    },
+    {
+      "heroId": 27,
+      "hour": 1797865200,
+      "winCount": 180,
+      "matchCount": 336
+    },
+    {
+      "heroId": 28,
+      "hour": 1797865200,
+      "winCount": 71,
+      "matchCount": 129
+    },
+    {
+      "heroId": 29,
+      "hour": 1797865200,
+      "winCount": 73,
+      "matchCount": 157
+    },
+    {
+      "heroId": 30,
+      "hour": 1797865200,
+      "winCount": 217,
+      "matchCount": 410
+    },
+    {
+      "heroId": 31,
+      "hour": 1797865200,
+      "winCount": 124,
+      "matchCount": 250
+    },
+    {
+      "heroId": 32,
+      "hour": 1797865200,
+      "winCount": 150,
+      "matchCount": 263
+    },
+    {
+      "heroId": 33,
+      "hour": 1797865200,
+      "winCount": 51,
+      "matchCount": 102
+    },
+    {
+      "heroId": 34,
+      "hour": 1797865200,
+      "winCount": 86,
+      "matchCount": 173
+    },
+    {
+      "heroId": 35,
+      "hour": 1797865200,
+      "winCount": 431,
+      "matchCount": 957
+    },
+    {
+      "heroId": 36,
+      "hour": 1797865200,
+      "winCount": 93,
+      "matchCount": 200
+    },
+    {
+      "heroId": 37,
+      "hour": 1797865200,
+      "winCount": 82,
+      "matchCount": 154
+    },
+    {
+      "heroId": 38,
+      "hour": 1797865200,
+      "winCount": 94,
+      "matchCount": 186
+    },
+    {
+      "heroId": 39,
+      "hour": 1797865200,
+      "winCount": 119,
+      "matchCount": 249
+    },
+    {
+      "heroId": 40,
+      "hour": 1797865200,
+      "winCount": 225,
+      "matchCount": 508
+    },
+    {
+      "heroId": 41,
+      "hour": 1797865200,
+      "winCount": 151,
+      "matchCount": 294
+    },
+    {
+      "heroId": 42,
+      "hour": 1797865200,
+      "winCount": 153,
+      "matchCount": 279
+    },
+    {
+      "heroId": 43,
+      "hour": 1797865200,
+      "winCount": 48,
+      "matchCount": 90
+    },
+    {
+      "heroId": 44,
+      "hour": 1797865200,
+      "winCount": 200,
+      "matchCount": 396
+    },
+    {
+      "heroId": 45,
+      "hour": 1797865200,
+      "winCount": 56,
+      "matchCount": 103
+    },
+    {
+      "heroId": 46,
+      "hour": 1797865200,
+      "winCount": 56,
+      "matchCount": 128
+    },
+    {
+      "heroId": 47,
+      "hour": 1797865200,
+      "winCount": 76,
+      "matchCount": 171
+    },
+    {
+      "heroId": 48,
+      "hour": 1797865200,
+      "winCount": 124,
+      "matchCount": 271
+    },
+    {
+      "heroId": 49,
+      "hour": 1797865200,
+      "winCount": 69,
+      "matchCount": 141
+    },
+    {
+      "heroId": 50,
+      "hour": 1797865200,
+      "winCount": 276,
+      "matchCount": 573
+    },
+    {
+      "heroId": 51,
+      "hour": 1797865200,
+      "winCount": 49,
+      "matchCount": 92
+    },
+    {
+      "heroId": 52,
+      "hour": 1797865200,
+      "winCount": 18,
+      "matchCount": 38
+    },
+    {
+      "heroId": 53,
+      "hour": 1797865200,
+      "winCount": 73,
+      "matchCount": 186
+    },
+    {
+      "heroId": 54,
+      "hour": 1797865200,
+      "winCount": 163,
+      "matchCount": 286
+    },
+    {
+      "heroId": 55,
+      "hour": 1797865200,
+      "winCount": 201,
+      "matchCount": 383
+    },
+    {
+      "heroId": 56,
+      "hour": 1797865200,
+      "winCount": 112,
+      "matchCount": 204
+    },
+    {
+      "heroId": 57,
+      "hour": 1797865200,
+      "winCount": 115,
+      "matchCount": 201
+    },
+    {
+      "heroId": 58,
+      "hour": 1797865200,
+      "winCount": 50,
+      "matchCount": 110
+    },
+    {
+      "heroId": 59,
+      "hour": 1797865200,
+      "winCount": 57,
+      "matchCount": 135
+    },
+    {
+      "heroId": 60,
+      "hour": 1797865200,
+      "winCount": 89,
+      "matchCount": 182
+    },
+    {
+      "heroId": 61,
+      "hour": 1797865200,
+      "winCount": 105,
+      "matchCount": 210
+    },
+    {
+      "heroId": 62,
+      "hour": 1797865200,
+      "winCount": 56,
+      "matchCount": 126
+    },
+    {
+      "heroId": 63,
+      "hour": 1797865200,
+      "winCount": 109,
+      "matchCount": 218
+    },
+    {
+      "heroId": 64,
+      "hour": 1797865200,
+      "winCount": 80,
+      "matchCount": 164
+    },
+    {
+      "heroId": 65,
+      "hour": 1797865200,
+      "winCount": 56,
+      "matchCount": 122
+    },
+    {
+      "heroId": 66,
+      "hour": 1797865200,
+      "winCount": 32,
+      "matchCount": 57
+    },
+    {
+      "heroId": 67,
+      "hour": 1797865200,
+      "winCount": 120,
+      "matchCount": 230
+    },
+    {
+      "heroId": 68,
+      "hour": 1797865200,
+      "winCount": 158,
+      "matchCount": 279
+    },
+    {
+      "heroId": 69,
+      "hour": 1797865200,
+      "winCount": 48,
+      "matchCount": 106
+    },
+    {
+      "heroId": 70,
+      "hour": 1797865200,
+      "winCount": 235,
+      "matchCount": 489
+    },
+    {
+      "heroId": 71,
+      "hour": 1797865200,
+      "winCount": 324,
+      "matchCount": 709
+    },
+    {
+      "heroId": 72,
+      "hour": 1797865200,
+      "winCount": 235,
+      "matchCount": 565
+    },
+    {
+      "heroId": 73,
+      "hour": 1797865200,
+      "winCount": 50,
+      "matchCount": 97
+    },
+    {
+      "heroId": 74,
+      "hour": 1797865200,
+      "winCount": 380,
+      "matchCount": 858
+    },
+    {
+      "heroId": 75,
+      "hour": 1797865200,
+      "winCount": 118,
+      "matchCount": 234
+    },
+    {
+      "heroId": 76,
+      "hour": 1797865200,
+      "winCount": 45,
+      "matchCount": 96
+    },
+    {
+      "heroId": 77,
+      "hour": 1797865200,
+      "winCount": 81,
+      "matchCount": 155
+    },
+    {
+      "heroId": 78,
+      "hour": 1797865200,
+      "winCount": 39,
+      "matchCount": 68
+    },
+    {
+      "heroId": 79,
+      "hour": 1797865200,
+      "winCount": 65,
+      "matchCount": 114
+    },
+    {
+      "heroId": 80,
+      "hour": 1797865200,
+      "winCount": 17,
+      "matchCount": 39
+    },
+    {
+      "heroId": 81,
+      "hour": 1797865200,
+      "winCount": 53,
+      "matchCount": 97
+    },
+    {
+      "heroId": 82,
+      "hour": 1797865200,
+      "winCount": 51,
+      "matchCount": 95
+    },
+    {
+      "heroId": 83,
+      "hour": 1797865200,
+      "winCount": 26,
+      "matchCount": 54
+    },
+    {
+      "heroId": 84,
+      "hour": 1797865200,
+      "winCount": 197,
+      "matchCount": 398
+    },
+    {
+      "heroId": 85,
+      "hour": 1797865200,
+      "winCount": 113,
+      "matchCount": 228
+    },
+    {
+      "heroId": 86,
+      "hour": 1797865200,
+      "winCount": 270,
+      "matchCount": 522
+    },
+    {
+      "heroId": 87,
+      "hour": 1797865200,
+      "winCount": 105,
+      "matchCount": 207
+    },
+    {
+      "heroId": 88,
+      "hour": 1797865200,
+      "winCount": 89,
+      "matchCount": 187
+    },
+    {
+      "heroId": 89,
+      "hour": 1797865200,
+      "winCount": 25,
+      "matchCount": 55
+    },
+    {
+      "heroId": 90,
+      "hour": 1797865200,
+      "winCount": 185,
+      "matchCount": 417
+    },
+    {
+      "heroId": 91,
+      "hour": 1797865200,
+      "winCount": 64,
+      "matchCount": 133
+    },
+    {
+      "heroId": 92,
+      "hour": 1797865200,
+      "winCount": 27,
+      "matchCount": 61
+    },
+    {
+      "heroId": 93,
+      "hour": 1797865200,
+      "winCount": 123,
+      "matchCount": 275
+    },
+    {
+      "heroId": 94,
+      "hour": 1797865200,
+      "winCount": 20,
+      "matchCount": 45
+    },
+    {
+      "heroId": 95,
+      "hour": 1797865200,
+      "winCount": 198,
+      "matchCount": 405
+    },
+    {
+      "heroId": 96,
+      "hour": 1797865200,
+      "winCount": 35,
+      "matchCount": 69
+    },
+    {
+      "heroId": 97,
+      "hour": 1797865200,
+      "winCount": 191,
+      "matchCount": 411
+    },
+    {
+      "heroId": 98,
+      "hour": 1797865200,
+      "winCount": 277,
+      "matchCount": 560
+    },
+    {
+      "heroId": 99,
+      "hour": 1797865200,
+      "winCount": 80,
+      "matchCount": 153
+    },
+    {
+      "heroId": 100,
+      "hour": 1797865200,
+      "winCount": 50,
+      "matchCount": 121
+    },
+    {
+      "heroId": 101,
+      "hour": 1797865200,
+      "winCount": 147,
+      "matchCount": 290
+    },
+    {
+      "heroId": 102,
+      "hour": 1797865200,
+      "winCount": 164,
+      "matchCount": 323
+    },
+    {
+      "heroId": 103,
+      "hour": 1797865200,
+      "winCount": 30,
+      "matchCount": 61
+    },
+    {
+      "heroId": 104,
+      "hour": 1797865200,
+      "winCount": 482,
+      "matchCount": 945
+    },
+    {
+      "heroId": 105,
+      "hour": 1797865200,
+      "winCount": 234,
+      "matchCount": 504
+    },
+    {
+      "heroId": 106,
+      "hour": 1797865200,
+      "winCount": 64,
+      "matchCount": 118
+    },
+    {
+      "heroId": 107,
+      "hour": 1797865200,
+      "winCount": 28,
+      "matchCount": 59
+    },
+    {
+      "heroId": 108,
+      "hour": 1797865200,
+      "winCount": 31,
+      "matchCount": 68
+    },
+    {
+      "heroId": 109,
+      "hour": 1797865200,
+      "winCount": 60,
+      "matchCount": 119
+    },
+    {
+      "heroId": 110,
+      "hour": 1797865200,
+      "winCount": 47,
+      "matchCount": 91
+    },
+    {
+      "heroId": 111,
+      "hour": 1797865200,
+      "winCount": 190,
+      "matchCount": 362
+    },
+    {
+      "heroId": 112,
+      "hour": 1797865200,
+      "winCount": 68,
+      "matchCount": 130
+    },
+    {
+      "heroId": 113,
+      "hour": 1797865200,
+      "winCount": 248,
+      "matchCount": 522
+    },
+    {
+      "heroId": 114,
+      "hour": 1797865200,
+      "winCount": 259,
+      "matchCount": 461
+    },
+    {
+      "heroId": 119,
+      "hour": 1797865200,
+      "winCount": 75,
+      "matchCount": 164
+    },
+    {
+      "heroId": 120,
+      "hour": 1797865200,
+      "winCount": 30,
+      "matchCount": 74
+    },
+    {
+      "heroId": 121,
+      "hour": 1797865200,
+      "winCount": 133,
+      "matchCount": 241
+    },
+    {
+      "heroId": 123,
+      "hour": 1797865200,
+      "winCount": 288,
+      "matchCount": 659
+    },
+    {
+      "heroId": 126,
+      "hour": 1797865200,
+      "winCount": 338,
+      "matchCount": 729
+    },
+    {
+      "heroId": 128,
+      "hour": 1797865200,
+      "winCount": 326,
+      "matchCount": 712
+    },
+    {
+      "heroId": 129,
+      "hour": 1797865200,
+      "winCount": 241,
+      "matchCount": 523
+    },
+    {
+      "heroId": 131,
+      "hour": 1797865200,
+      "winCount": 118,
+      "matchCount": 288
+    },
+    {
+      "heroId": 135,
+      "hour": 1797865200,
+      "winCount": 239,
+      "matchCount": 483
+    },
+    {
+      "heroId": 136,
+      "hour": 1797865200,
+      "winCount": 195,
+      "matchCount": 419
+    },
+    {
+      "heroId": 137,
+      "hour": 1797865200,
+      "winCount": 106,
+      "matchCount": 225
+    },
+    {
+      "heroId": 138,
+      "hour": 1797865200,
+      "winCount": 187,
+      "matchCount": 435
+    },
+    {
+      "heroId": 145,
+      "hour": 1797865200,
+      "winCount": 290,
+      "matchCount": 588
+    },
+    {
+      "heroId": 150,
+      "hour": 1797865200,
+      "winCount": 629,
+      "matchCount": 1309
+    },
+    {
+      "heroId": 155,
+      "hour": 1797865200,
+      "winCount": 131,
+      "matchCount": 248
+    },
+    {
+      "heroId": 1,
+      "hour": 1797868800,
+      "winCount": 101,
+      "matchCount": 206
+    },
+    {
+      "heroId": 2,
+      "hour": 1797868800,
+      "winCount": 214,
+      "matchCount": 436
+    },
+    {
+      "heroId": 3,
+      "hour": 1797868800,
+      "winCount": 23,
+      "matchCount": 37
+    },
+    {
+      "heroId": 4,
+      "hour": 1797868800,
+      "winCount": 36,
+      "matchCount": 80
+    },
+    {
+      "heroId": 5,
+      "hour": 1797868800,
+      "winCount": 174,
+      "matchCount": 339
+    },
+    {
+      "heroId": 6,
+      "hour": 1797868800,
+      "winCount": 88,
+      "matchCount": 166
+    },
+    {
+      "heroId": 7,
+      "hour": 1797868800,
+      "winCount": 151,
+      "matchCount": 304
+    },
+    {
+      "heroId": 8,
+      "hour": 1797868800,
+      "winCount": 69,
+      "matchCount": 137
+    },
+    {
+      "heroId": 9,
+      "hour": 1797868800,
+      "winCount": 114,
+      "matchCount": 259
+    },
+    {
+      "heroId": 10,
+      "hour": 1797868800,
+      "winCount": 46,
+      "matchCount": 97
+    },
+    {
+      "heroId": 11,
+      "hour": 1797868800,
+      "winCount": 117,
+      "matchCount": 233
+    },
+    {
+      "heroId": 12,
+      "hour": 1797868800,
+      "winCount": 87,
+      "matchCount": 159
+    },
+    {
+      "heroId": 13,
+      "hour": 1797868800,
+      "winCount": 29,
+      "matchCount": 56
+    },
+    {
+      "heroId": 14,
+      "hour": 1797868800,
+      "winCount": 213,
+      "matchCount": 442
+    },
+    {
+      "heroId": 15,
+      "hour": 1797868800,
+      "winCount": 18,
+      "matchCount": 46
+    },
+    {
+      "heroId": 16,
+      "hour": 1797868800,
+      "winCount": 81,
+      "matchCount": 172
+    },
+    {
+      "heroId": 17,
+      "hour": 1797868800,
+      "winCount": 56,
+      "matchCount": 112
+    },
+    {
+      "heroId": 18,
+      "hour": 1797868800,
+      "winCount": 73,
+      "matchCount": 137
+    },
+    {
+      "heroId": 19,
+      "hour": 1797868800,
+      "winCount": 81,
+      "matchCount": 147
+    },
+    {
+      "heroId": 20,
+      "hour": 1797868800,
+      "winCount": 57,
+      "matchCount": 108
+    },
+    {
+      "heroId": 21,
+      "hour": 1797868800,
+      "winCount": 211,
+      "matchCount": 410
+    },
+    {
+      "heroId": 22,
+      "hour": 1797868800,
+      "winCount": 72,
+      "matchCount": 156
+    },
+    {
+      "heroId": 23,
+      "hour": 1797868800,
+      "winCount": 157,
+      "matchCount": 307
+    },
+    {
+      "heroId": 25,
+      "hour": 1797868800,
+      "winCount": 163,
+      "matchCount": 363
+    },
+    {
+      "heroId": 26,
+      "hour": 1797868800,
+      "winCount": 150,
+      "matchCount": 276
+    },
+    {
+      "heroId": 27,
+      "hour": 1797868800,
+      "winCount": 94,
+      "matchCount": 191
+    },
+    {
+      "heroId": 28,
+      "hour": 1797868800,
+      "winCount": 42,
+      "matchCount": 73
+    },
+    {
+      "heroId": 29,
+      "hour": 1797868800,
+      "winCount": 53,
+      "matchCount": 105
+    },
+    {
+      "heroId": 30,
+      "hour": 1797868800,
+      "winCount": 103,
+      "matchCount": 197
+    },
+    {
+      "heroId": 31,
+      "hour": 1797868800,
+      "winCount": 64,
+      "matchCount": 144
+    },
+    {
+      "heroId": 32,
+      "hour": 1797868800,
+      "winCount": 64,
+      "matchCount": 127
+    },
+    {
+      "heroId": 33,
+      "hour": 1797868800,
+      "winCount": 32,
+      "matchCount": 54
+    },
+    {
+      "heroId": 34,
+      "hour": 1797868800,
+      "winCount": 58,
+      "matchCount": 100
+    },
+    {
+      "heroId": 35,
+      "hour": 1797868800,
+      "winCount": 245,
+      "matchCount": 549
+    },
+    {
+      "heroId": 36,
+      "hour": 1797868800,
+      "winCount": 66,
+      "matchCount": 117
+    },
+    {
+      "heroId": 37,
+      "hour": 1797868800,
+      "winCount": 42,
+      "matchCount": 78
+    },
+    {
+      "heroId": 38,
+      "hour": 1797868800,
+      "winCount": 51,
+      "matchCount": 82
+    },
+    {
+      "heroId": 39,
+      "hour": 1797868800,
+      "winCount": 66,
+      "matchCount": 124
+    },
+    {
+      "heroId": 40,
+      "hour": 1797868800,
+      "winCount": 122,
+      "matchCount": 256
+    },
+    {
+      "heroId": 41,
+      "hour": 1797868800,
+      "winCount": 78,
+      "matchCount": 138
+    },
+    {
+      "heroId": 42,
+      "hour": 1797868800,
+      "winCount": 78,
+      "matchCount": 159
+    },
+    {
+      "heroId": 43,
+      "hour": 1797868800,
+      "winCount": 27,
+      "matchCount": 53
+    },
+    {
+      "heroId": 44,
+      "hour": 1797868800,
+      "winCount": 91,
+      "matchCount": 199
+    },
+    {
+      "heroId": 45,
+      "hour": 1797868800,
+      "winCount": 21,
+      "matchCount": 49
+    },
+    {
+      "heroId": 46,
+      "hour": 1797868800,
+      "winCount": 40,
+      "matchCount": 91
+    },
+    {
+      "heroId": 47,
+      "hour": 1797868800,
+      "winCount": 38,
+      "matchCount": 92
+    },
+    {
+      "heroId": 48,
+      "hour": 1797868800,
+      "winCount": 61,
+      "matchCount": 127
+    },
+    {
+      "heroId": 49,
+      "hour": 1797868800,
+      "winCount": 38,
+      "matchCount": 77
+    },
+    {
+      "heroId": 50,
+      "hour": 1797868800,
+      "winCount": 141,
+      "matchCount": 283
+    },
+    {
+      "heroId": 51,
+      "hour": 1797868800,
+      "winCount": 13,
+      "matchCount": 32
+    },
+    {
+      "heroId": 52,
+      "hour": 1797868800,
+      "winCount": 8,
+      "matchCount": 22
+    },
+    {
+      "heroId": 53,
+      "hour": 1797868800,
+      "winCount": 42,
+      "matchCount": 97
+    },
+    {
+      "heroId": 54,
+      "hour": 1797868800,
+      "winCount": 72,
+      "matchCount": 137
+    },
+    {
+      "heroId": 55,
+      "hour": 1797868800,
+      "winCount": 100,
+      "matchCount": 198
+    },
+    {
+      "heroId": 56,
+      "hour": 1797868800,
+      "winCount": 51,
+      "matchCount": 92
+    },
+    {
+      "heroId": 57,
+      "hour": 1797868800,
+      "winCount": 72,
+      "matchCount": 141
+    },
+    {
+      "heroId": 58,
+      "hour": 1797868800,
+      "winCount": 21,
+      "matchCount": 43
+    },
+    {
+      "heroId": 59,
+      "hour": 1797868800,
+      "winCount": 46,
+      "matchCount": 72
+    },
+    {
+      "heroId": 60,
+      "hour": 1797868800,
+      "winCount": 43,
+      "matchCount": 82
+    },
+    {
+      "heroId": 61,
+      "hour": 1797868800,
+      "winCount": 51,
+      "matchCount": 101
+    },
+    {
+      "heroId": 62,
+      "hour": 1797868800,
+      "winCount": 41,
+      "matchCount": 81
+    },
+    {
+      "heroId": 63,
+      "hour": 1797868800,
+      "winCount": 65,
+      "matchCount": 115
+    },
+    {
+      "heroId": 64,
+      "hour": 1797868800,
+      "winCount": 39,
+      "matchCount": 93
+    },
+    {
+      "heroId": 65,
+      "hour": 1797868800,
+      "winCount": 27,
+      "matchCount": 57
+    },
+    {
+      "heroId": 66,
+      "hour": 1797868800,
+      "winCount": 11,
+      "matchCount": 28
+    },
+    {
+      "heroId": 67,
+      "hour": 1797868800,
+      "winCount": 60,
+      "matchCount": 118
+    },
+    {
+      "heroId": 68,
+      "hour": 1797868800,
+      "winCount": 80,
+      "matchCount": 153
+    },
+    {
+      "heroId": 69,
+      "hour": 1797868800,
+      "winCount": 20,
+      "matchCount": 47
+    },
+    {
+      "heroId": 70,
+      "hour": 1797868800,
+      "winCount": 122,
+      "matchCount": 250
+    },
+    {
+      "heroId": 71,
+      "hour": 1797868800,
+      "winCount": 175,
+      "matchCount": 399
+    },
+    {
+      "heroId": 72,
+      "hour": 1797868800,
+      "winCount": 139,
+      "matchCount": 311
+    },
+    {
+      "heroId": 73,
+      "hour": 1797868800,
+      "winCount": 29,
+      "matchCount": 55
+    },
+    {
+      "heroId": 74,
+      "hour": 1797868800,
+      "winCount": 216,
+      "matchCount": 455
+    },
+    {
+      "heroId": 75,
+      "hour": 1797868800,
+      "winCount": 61,
+      "matchCount": 139
+    },
+    {
+      "heroId": 76,
+      "hour": 1797868800,
+      "winCount": 23,
+      "matchCount": 51
+    },
+    {
+      "heroId": 77,
+      "hour": 1797868800,
+      "winCount": 44,
+      "matchCount": 80
+    },
+    {
+      "heroId": 78,
+      "hour": 1797868800,
+      "winCount": 16,
+      "matchCount": 34
+    },
+    {
+      "heroId": 79,
+      "hour": 1797868800,
+      "winCount": 26,
+      "matchCount": 59
+    },
+    {
+      "heroId": 80,
+      "hour": 1797868800,
+      "winCount": 12,
+      "matchCount": 22
+    },
+    {
+      "heroId": 81,
+      "hour": 1797868800,
+      "winCount": 21,
+      "matchCount": 40
+    },
+    {
+      "heroId": 82,
+      "hour": 1797868800,
+      "winCount": 31,
+      "matchCount": 49
+    },
+    {
+      "heroId": 83,
+      "hour": 1797868800,
+      "winCount": 6,
+      "matchCount": 19
+    },
+    {
+      "heroId": 84,
+      "hour": 1797868800,
+      "winCount": 102,
+      "matchCount": 224
+    },
+    {
+      "heroId": 85,
+      "hour": 1797868800,
+      "winCount": 62,
+      "matchCount": 122
+    },
+    {
+      "heroId": 86,
+      "hour": 1797868800,
+      "winCount": 136,
+      "matchCount": 253
+    },
+    {
+      "heroId": 87,
+      "hour": 1797868800,
+      "winCount": 39,
+      "matchCount": 93
+    },
+    {
+      "heroId": 88,
+      "hour": 1797868800,
+      "winCount": 43,
+      "matchCount": 98
+    },
+    {
+      "heroId": 89,
+      "hour": 1797868800,
+      "winCount": 15,
+      "matchCount": 26
+    },
+    {
+      "heroId": 90,
+      "hour": 1797868800,
+      "winCount": 106,
+      "matchCount": 210
+    },
+    {
+      "heroId": 91,
+      "hour": 1797868800,
+      "winCount": 42,
+      "matchCount": 75
+    },
+    {
+      "heroId": 92,
+      "hour": 1797868800,
+      "winCount": 20,
+      "matchCount": 37
+    },
+    {
+      "heroId": 93,
+      "hour": 1797868800,
+      "winCount": 59,
+      "matchCount": 139
+    },
+    {
+      "heroId": 94,
+      "hour": 1797868800,
+      "winCount": 9,
+      "matchCount": 26
+    },
+    {
+      "heroId": 95,
+      "hour": 1797868800,
+      "winCount": 105,
+      "matchCount": 229
+    },
+    {
+      "heroId": 96,
+      "hour": 1797868800,
+      "winCount": 14,
+      "matchCount": 36
+    },
+    {
+      "heroId": 97,
+      "hour": 1797868800,
+      "winCount": 99,
+      "matchCount": 198
+    },
+    {
+      "heroId": 98,
+      "hour": 1797868800,
+      "winCount": 143,
+      "matchCount": 281
+    },
+    {
+      "heroId": 99,
+      "hour": 1797868800,
+      "winCount": 54,
+      "matchCount": 99
+    },
+    {
+      "heroId": 100,
+      "hour": 1797868800,
+      "winCount": 29,
+      "matchCount": 75
+    },
+    {
+      "heroId": 101,
+      "hour": 1797868800,
+      "winCount": 87,
+      "matchCount": 165
+    },
+    {
+      "heroId": 102,
+      "hour": 1797868800,
+      "winCount": 98,
+      "matchCount": 169
+    },
+    {
+      "heroId": 103,
+      "hour": 1797868800,
+      "winCount": 22,
+      "matchCount": 36
+    },
+    {
+      "heroId": 104,
+      "hour": 1797868800,
+      "winCount": 281,
+      "matchCount": 542
+    },
+    {
+      "heroId": 105,
+      "hour": 1797868800,
+      "winCount": 135,
+      "matchCount": 269
+    },
+    {
+      "heroId": 106,
+      "hour": 1797868800,
+      "winCount": 21,
+      "matchCount": 59
+    },
+    {
+      "heroId": 107,
+      "hour": 1797868800,
+      "winCount": 21,
+      "matchCount": 37
+    },
+    {
+      "heroId": 108,
+      "hour": 1797868800,
+      "winCount": 20,
+      "matchCount": 40
+    },
+    {
+      "heroId": 109,
+      "hour": 1797868800,
+      "winCount": 30,
+      "matchCount": 53
+    },
+    {
+      "heroId": 110,
+      "hour": 1797868800,
+      "winCount": 22,
+      "matchCount": 40
+    },
+    {
+      "heroId": 111,
+      "hour": 1797868800,
+      "winCount": 110,
+      "matchCount": 213
+    },
+    {
+      "heroId": 112,
+      "hour": 1797868800,
+      "winCount": 34,
+      "matchCount": 66
+    },
+    {
+      "heroId": 113,
+      "hour": 1797868800,
+      "winCount": 125,
+      "matchCount": 259
+    },
+    {
+      "heroId": 114,
+      "hour": 1797868800,
+      "winCount": 125,
+      "matchCount": 242
+    },
+    {
+      "heroId": 119,
+      "hour": 1797868800,
+      "winCount": 34,
+      "matchCount": 71
+    },
+    {
+      "heroId": 120,
+      "hour": 1797868800,
+      "winCount": 17,
+      "matchCount": 44
+    },
+    {
+      "heroId": 121,
+      "hour": 1797868800,
+      "winCount": 61,
+      "matchCount": 139
+    },
+    {
+      "heroId": 123,
+      "hour": 1797868800,
+      "winCount": 166,
+      "matchCount": 339
+    },
+    {
+      "heroId": 126,
+      "hour": 1797868800,
+      "winCount": 207,
+      "matchCount": 422
+    },
+    {
+      "heroId": 128,
+      "hour": 1797868800,
+      "winCount": 184,
+      "matchCount": 413
+    },
+    {
+      "heroId": 129,
+      "hour": 1797868800,
+      "winCount": 135,
+      "matchCount": 285
+    },
+    {
+      "heroId": 131,
+      "hour": 1797868800,
+      "winCount": 56,
+      "matchCount": 142
+    },
+    {
+      "heroId": 135,
+      "hour": 1797868800,
+      "winCount": 137,
+      "matchCount": 271
+    },
+    {
+      "heroId": 136,
+      "hour": 1797868800,
+      "winCount": 123,
+      "matchCount": 261
+    },
+    {
+      "heroId": 137,
+      "hour": 1797868800,
+      "winCount": 50,
+      "matchCount": 103
+    },
+    {
+      "heroId": 138,
+      "hour": 1797868800,
+      "winCount": 113,
+      "matchCount": 236
+    },
+    {
+      "heroId": 145,
+      "hour": 1797868800,
+      "winCount": 150,
+      "matchCount": 318
+    },
+    {
+      "heroId": 150,
+      "hour": 1797868800,
+      "winCount": 355,
+      "matchCount": 713
+    },
+    {
+      "heroId": 155,
+      "hour": 1797868800,
+      "winCount": 82,
+      "matchCount": 148
+    },
+    {
+      "heroId": 1,
+      "hour": 1797872400,
+      "winCount": 153,
+      "matchCount": 341
+    },
+    {
+      "heroId": 2,
+      "hour": 1797872400,
+      "winCount": 329,
+      "matchCount": 662
+    },
+    {
+      "heroId": 3,
+      "hour": 1797872400,
+      "winCount": 39,
+      "matchCount": 68
+    },
+    {
+      "heroId": 4,
+      "hour": 1797872400,
+      "winCount": 49,
+      "matchCount": 111
+    },
+    {
+      "heroId": 5,
+      "hour": 1797872400,
+      "winCount": 273,
+      "matchCount": 564
+    },
+    {
+      "heroId": 6,
+      "hour": 1797872400,
+      "winCount": 134,
+      "matchCount": 256
+    },
+    {
+      "heroId": 7,
+      "hour": 1797872400,
+      "winCount": 252,
+      "matchCount": 502
+    },
+    {
+      "heroId": 8,
+      "hour": 1797872400,
+      "winCount": 128,
+      "matchCount": 246
+    },
+    {
+      "heroId": 9,
+      "hour": 1797872400,
+      "winCount": 190,
+      "matchCount": 374
+    },
+    {
+      "heroId": 10,
+      "hour": 1797872400,
+      "winCount": 105,
+      "matchCount": 189
+    },
+    {
+      "heroId": 11,
+      "hour": 1797872400,
+      "winCount": 171,
+      "matchCount": 367
+    },
+    {
+      "heroId": 12,
+      "hour": 1797872400,
+      "winCount": 130,
+      "matchCount": 252
+    },
+    {
+      "heroId": 13,
+      "hour": 1797872400,
+      "winCount": 44,
+      "matchCount": 89
+    },
+    {
+      "heroId": 14,
+      "hour": 1797872400,
+      "winCount": 394,
+      "matchCount": 753
+    },
+    {
+      "heroId": 15,
+      "hour": 1797872400,
+      "winCount": 27,
+      "matchCount": 73
+    },
+    {
+      "heroId": 16,
+      "hour": 1797872400,
+      "winCount": 149,
+      "matchCount": 277
+    },
+    {
+      "heroId": 17,
+      "hour": 1797872400,
+      "winCount": 72,
+      "matchCount": 173
+    },
+    {
+      "heroId": 18,
+      "hour": 1797872400,
+      "winCount": 125,
+      "matchCount": 236
+    },
+    {
+      "heroId": 19,
+      "hour": 1797872400,
+      "winCount": 119,
+      "matchCount": 214
+    },
+    {
+      "heroId": 20,
+      "hour": 1797872400,
+      "winCount": 86,
+      "matchCount": 169
+    },
+    {
+      "heroId": 21,
+      "hour": 1797872400,
+      "winCount": 379,
+      "matchCount": 780
+    },
+    {
+      "heroId": 22,
+      "hour": 1797872400,
+      "winCount": 128,
+      "matchCount": 256
+    },
+    {
+      "heroId": 23,
+      "hour": 1797872400,
+      "winCount": 205,
+      "matchCount": 449
+    },
+    {
+      "heroId": 25,
+      "hour": 1797872400,
+      "winCount": 209,
+      "matchCount": 529
+    },
+    {
+      "heroId": 26,
+      "hour": 1797872400,
+      "winCount": 228,
+      "matchCount": 471
+    },
+    {
+      "heroId": 27,
+      "hour": 1797872400,
+      "winCount": 175,
+      "matchCount": 282
+    },
+    {
+      "heroId": 28,
+      "hour": 1797872400,
+      "winCount": 62,
+      "matchCount": 119
+    },
+    {
+      "heroId": 29,
+      "hour": 1797872400,
+      "winCount": 81,
+      "matchCount": 166
+    },
+    {
+      "heroId": 30,
+      "hour": 1797872400,
+      "winCount": 180,
+      "matchCount": 374
+    },
+    {
+      "heroId": 31,
+      "hour": 1797872400,
+      "winCount": 106,
+      "matchCount": 199
+    },
+    {
+      "heroId": 32,
+      "hour": 1797872400,
+      "winCount": 105,
+      "matchCount": 207
+    },
+    {
+      "heroId": 33,
+      "hour": 1797872400,
+      "winCount": 40,
+      "matchCount": 85
+    },
+    {
+      "heroId": 34,
+      "hour": 1797872400,
+      "winCount": 54,
+      "matchCount": 117
+    },
+    {
+      "heroId": 35,
+      "hour": 1797872400,
+      "winCount": 437,
+      "matchCount": 897
+    },
+    {
+      "heroId": 36,
+      "hour": 1797872400,
+      "winCount": 92,
+      "matchCount": 179
+    },
+    {
+      "heroId": 37,
+      "hour": 1797872400,
+      "winCount": 78,
+      "matchCount": 154
+    },
+    {
+      "heroId": 38,
+      "hour": 1797872400,
+      "winCount": 75,
+      "matchCount": 134
+    },
+    {
+      "heroId": 39,
+      "hour": 1797872400,
+      "winCount": 104,
+      "matchCount": 218
+    },
+    {
+      "heroId": 40,
+      "hour": 1797872400,
+      "winCount": 216,
+      "matchCount": 458
+    },
+    {
+      "heroId": 41,
+      "hour": 1797872400,
+      "winCount": 114,
+      "matchCount": 218
+    },
+    {
+      "heroId": 42,
+      "hour": 1797872400,
+      "winCount": 142,
+      "matchCount": 258
+    },
+    {
+      "heroId": 43,
+      "hour": 1797872400,
+      "winCount": 40,
+      "matchCount": 83
+    },
+    {
+      "heroId": 44,
+      "hour": 1797872400,
+      "winCount": 197,
+      "matchCount": 358
+    },
+    {
+      "heroId": 45,
+      "hour": 1797872400,
+      "winCount": 44,
+      "matchCount": 73
+    },
+    {
+      "heroId": 46,
+      "hour": 1797872400,
+      "winCount": 67,
+      "matchCount": 139
+    },
+    {
+      "heroId": 47,
+      "hour": 1797872400,
+      "winCount": 86,
+      "matchCount": 175
+    },
+    {
+      "heroId": 48,
+      "hour": 1797872400,
+      "winCount": 98,
+      "matchCount": 202
+    },
+    {
+      "heroId": 49,
+      "hour": 1797872400,
+      "winCount": 67,
+      "matchCount": 126
+    },
+    {
+      "heroId": 50,
+      "hour": 1797872400,
+      "winCount": 239,
+      "matchCount": 521
+    },
+    {
+      "heroId": 51,
+      "hour": 1797872400,
+      "winCount": 22,
+      "matchCount": 55
+    },
+    {
+      "heroId": 52,
+      "hour": 1797872400,
+      "winCount": 14,
+      "matchCount": 27
+    },
+    {
+      "heroId": 53,
+      "hour": 1797872400,
+      "winCount": 72,
+      "matchCount": 185
+    },
+    {
+      "heroId": 54,
+      "hour": 1797872400,
+      "winCount": 110,
+      "matchCount": 217
+    },
+    {
+      "heroId": 55,
+      "hour": 1797872400,
+      "winCount": 160,
+      "matchCount": 348
+    },
+    {
+      "heroId": 56,
+      "hour": 1797872400,
+      "winCount": 78,
+      "matchCount": 181
+    },
+    {
+      "heroId": 57,
+      "hour": 1797872400,
+      "winCount": 122,
+      "matchCount": 210
+    },
+    {
+      "heroId": 58,
+      "hour": 1797872400,
+      "winCount": 48,
+      "matchCount": 86
+    },
+    {
+      "heroId": 59,
+      "hour": 1797872400,
+      "winCount": 40,
+      "matchCount": 102
+    },
+    {
+      "heroId": 60,
+      "hour": 1797872400,
+      "winCount": 71,
+      "matchCount": 153
+    },
+    {
+      "heroId": 61,
+      "hour": 1797872400,
+      "winCount": 99,
+      "matchCount": 179
+    },
+    {
+      "heroId": 62,
+      "hour": 1797872400,
+      "winCount": 69,
+      "matchCount": 123
+    },
+    {
+      "heroId": 63,
+      "hour": 1797872400,
+      "winCount": 98,
+      "matchCount": 205
+    },
+    {
+      "heroId": 64,
+      "hour": 1797872400,
+      "winCount": 84,
+      "matchCount": 168
+    },
+    {
+      "heroId": 65,
+      "hour": 1797872400,
+      "winCount": 44,
+      "matchCount": 96
+    },
+    {
+      "heroId": 66,
+      "hour": 1797872400,
+      "winCount": 34,
+      "matchCount": 53
+    },
+    {
+      "heroId": 67,
+      "hour": 1797872400,
+      "winCount": 101,
+      "matchCount": 173
+    },
+    {
+      "heroId": 68,
+      "hour": 1797872400,
+      "winCount": 126,
+      "matchCount": 248
+    },
+    {
+      "heroId": 69,
+      "hour": 1797872400,
+      "winCount": 31,
+      "matchCount": 85
+    },
+    {
+      "heroId": 70,
+      "hour": 1797872400,
+      "winCount": 191,
+      "matchCount": 404
+    },
+    {
+      "heroId": 71,
+      "hour": 1797872400,
+      "winCount": 256,
+      "matchCount": 606
+    },
+    {
+      "heroId": 72,
+      "hour": 1797872400,
+      "winCount": 216,
+      "matchCount": 499
+    },
+    {
+      "heroId": 73,
+      "hour": 1797872400,
+      "winCount": 34,
+      "matchCount": 67
+    },
+    {
+      "heroId": 74,
+      "hour": 1797872400,
+      "winCount": 334,
+      "matchCount": 731
+    },
+    {
+      "heroId": 75,
+      "hour": 1797872400,
+      "winCount": 125,
+      "matchCount": 226
+    },
+    {
+      "heroId": 76,
+      "hour": 1797872400,
+      "winCount": 46,
+      "matchCount": 82
+    },
+    {
+      "heroId": 77,
+      "hour": 1797872400,
+      "winCount": 62,
+      "matchCount": 124
+    },
+    {
+      "heroId": 78,
+      "hour": 1797872400,
+      "winCount": 25,
+      "matchCount": 54
+    },
+    {
+      "heroId": 79,
+      "hour": 1797872400,
+      "winCount": 48,
+      "matchCount": 104
+    },
+    {
+      "heroId": 80,
+      "hour": 1797872400,
+      "winCount": 10,
+      "matchCount": 29
+    },
+    {
+      "heroId": 81,
+      "hour": 1797872400,
+      "winCount": 40,
+      "matchCount": 77
+    },
+    {
+      "heroId": 82,
+      "hour": 1797872400,
+      "winCount": 38,
+      "matchCount": 71
+    },
+    {
+      "heroId": 83,
+      "hour": 1797872400,
+      "winCount": 17,
+      "matchCount": 37
+    },
+    {
+      "heroId": 84,
+      "hour": 1797872400,
+      "winCount": 157,
+      "matchCount": 319
+    },
+    {
+      "heroId": 85,
+      "hour": 1797872400,
+      "winCount": 99,
+      "matchCount": 192
+    },
+    {
+      "heroId": 86,
+      "hour": 1797872400,
+      "winCount": 186,
+      "matchCount": 403
+    },
+    {
+      "heroId": 87,
+      "hour": 1797872400,
+      "winCount": 85,
+      "matchCount": 153
+    },
+    {
+      "heroId": 88,
+      "hour": 1797872400,
+      "winCount": 83,
+      "matchCount": 160
+    },
+    {
+      "heroId": 89,
+      "hour": 1797872400,
+      "winCount": 24,
+      "matchCount": 48
+    },
+    {
+      "heroId": 90,
+      "hour": 1797872400,
+      "winCount": 180,
+      "matchCount": 365
+    },
+    {
+      "heroId": 91,
+      "hour": 1797872400,
+      "winCount": 59,
+      "matchCount": 133
+    },
+    {
+      "heroId": 92,
+      "hour": 1797872400,
+      "winCount": 34,
+      "matchCount": 62
+    },
+    {
+      "heroId": 93,
+      "hour": 1797872400,
+      "winCount": 110,
+      "matchCount": 244
+    },
+    {
+      "heroId": 94,
+      "hour": 1797872400,
+      "winCount": 33,
+      "matchCount": 57
+    },
+    {
+      "heroId": 95,
+      "hour": 1797872400,
+      "winCount": 165,
+      "matchCount": 343
+    },
+    {
+      "heroId": 96,
+      "hour": 1797872400,
+      "winCount": 20,
+      "matchCount": 54
+    },
+    {
+      "heroId": 97,
+      "hour": 1797872400,
+      "winCount": 177,
+      "matchCount": 347
+    },
+    {
+      "heroId": 98,
+      "hour": 1797872400,
+      "winCount": 225,
+      "matchCount": 453
+    },
+    {
+      "heroId": 99,
+      "hour": 1797872400,
+      "winCount": 83,
+      "matchCount": 161
+    },
+    {
+      "heroId": 100,
+      "hour": 1797872400,
+      "winCount": 44,
+      "matchCount": 92
+    },
+    {
+      "heroId": 101,
+      "hour": 1797872400,
+      "winCount": 112,
+      "matchCount": 236
+    },
+    {
+      "heroId": 102,
+      "hour": 1797872400,
+      "winCount": 158,
+      "matchCount": 293
+    },
+    {
+      "heroId": 103,
+      "hour": 1797872400,
+      "winCount": 37,
+      "matchCount": 60
+    },
+    {
+      "heroId": 104,
+      "hour": 1797872400,
+      "winCount": 418,
+      "matchCount": 768
+    },
+    {
+      "heroId": 105,
+      "hour": 1797872400,
+      "winCount": 210,
+      "matchCount": 451
+    },
+    {
+      "heroId": 106,
+      "hour": 1797872400,
+      "winCount": 54,
+      "matchCount": 118
+    },
+    {
+      "heroId": 107,
+      "hour": 1797872400,
+      "winCount": 30,
+      "matchCount": 61
+    },
+    {
+      "heroId": 108,
+      "hour": 1797872400,
+      "winCount": 25,
+      "matchCount": 54
+    },
+    {
+      "heroId": 109,
+      "hour": 1797872400,
+      "winCount": 56,
+      "matchCount": 108
+    },
+    {
+      "heroId": 110,
+      "hour": 1797872400,
+      "winCount": 34,
+      "matchCount": 67
+    },
+    {
+      "heroId": 111,
+      "hour": 1797872400,
+      "winCount": 147,
+      "matchCount": 317
+    },
+    {
+      "heroId": 112,
+      "hour": 1797872400,
+      "winCount": 37,
+      "matchCount": 93
+    },
+    {
+      "heroId": 113,
+      "hour": 1797872400,
+      "winCount": 197,
+      "matchCount": 433
+    },
+    {
+      "heroId": 114,
+      "hour": 1797872400,
+      "winCount": 210,
+      "matchCount": 411
+    },
+    {
+      "heroId": 119,
+      "hour": 1797872400,
+      "winCount": 62,
+      "matchCount": 144
+    },
+    {
+      "heroId": 120,
+      "hour": 1797872400,
+      "winCount": 23,
+      "matchCount": 58
+    },
+    {
+      "heroId": 121,
+      "hour": 1797872400,
+      "winCount": 122,
+      "matchCount": 213
+    },
+    {
+      "heroId": 123,
+      "hour": 1797872400,
+      "winCount": 269,
+      "matchCount": 591
+    },
+    {
+      "heroId": 126,
+      "hour": 1797872400,
+      "winCount": 273,
+      "matchCount": 594
+    },
+    {
+      "heroId": 128,
+      "hour": 1797872400,
+      "winCount": 264,
+      "matchCount": 598
+    },
+    {
+      "heroId": 129,
+      "hour": 1797872400,
+      "winCount": 198,
+      "matchCount": 428
+    },
+    {
+      "heroId": 131,
+      "hour": 1797872400,
+      "winCount": 118,
+      "matchCount": 231
+    },
+    {
+      "heroId": 135,
+      "hour": 1797872400,
+      "winCount": 205,
+      "matchCount": 408
+    },
+    {
+      "heroId": 136,
+      "hour": 1797872400,
+      "winCount": 194,
+      "matchCount": 383
+    },
+    {
+      "heroId": 137,
+      "hour": 1797872400,
+      "winCount": 101,
+      "matchCount": 210
+    },
+    {
+      "heroId": 138,
+      "hour": 1797872400,
+      "winCount": 175,
+      "matchCount": 407
+    },
+    {
+      "heroId": 145,
+      "hour": 1797872400,
+      "winCount": 240,
+      "matchCount": 514
+    },
+    {
+      "heroId": 150,
+      "hour": 1797872400,
+      "winCount": 539,
+      "matchCount": 1130
+    },
+    {
+      "heroId": 155,
+      "hour": 1797872400,
+      "winCount": 130,
+      "matchCount": 263
+    },
+    {
+      "heroId": 1,
+      "hour": 1797876000,
+      "winCount": 163,
+      "matchCount": 340
+    },
+    {
+      "heroId": 2,
+      "hour": 1797876000,
+      "winCount": 273,
+      "matchCount": 582
+    },
+    {
+      "heroId": 3,
+      "hour": 1797876000,
+      "winCount": 27,
+      "matchCount": 61
+    },
+    {
+      "heroId": 4,
+      "hour": 1797876000,
+      "winCount": 56,
+      "matchCount": 104
+    },
+    {
+      "heroId": 5,
+      "hour": 1797876000,
+      "winCount": 285,
+      "matchCount": 569
+    },
+    {
+      "heroId": 6,
+      "hour": 1797876000,
+      "winCount": 116,
+      "matchCount": 226
+    },
+    {
+      "heroId": 7,
+      "hour": 1797876000,
+      "winCount": 246,
+      "matchCount": 485
+    },
+    {
+      "heroId": 8,
+      "hour": 1797876000,
+      "winCount": 114,
+      "matchCount": 237
+    },
+    {
+      "heroId": 9,
+      "hour": 1797876000,
+      "winCount": 163,
+      "matchCount": 323
+    },
+    {
+      "heroId": 10,
+      "hour": 1797876000,
+      "winCount": 90,
+      "matchCount": 172
+    },
+    {
+      "heroId": 11,
+      "hour": 1797876000,
+      "winCount": 183,
+      "matchCount": 373
+    },
+    {
+      "heroId": 12,
+      "hour": 1797876000,
+      "winCount": 108,
+      "matchCount": 210
+    },
+    {
+      "heroId": 13,
+      "hour": 1797876000,
+      "winCount": 40,
+      "matchCount": 92
+    },
+    {
+      "heroId": 14,
+      "hour": 1797876000,
+      "winCount": 318,
+      "matchCount": 652
+    },
+    {
+      "heroId": 15,
+      "hour": 1797876000,
+      "winCount": 36,
+      "matchCount": 67
+    },
+    {
+      "heroId": 16,
+      "hour": 1797876000,
+      "winCount": 155,
+      "matchCount": 275
+    },
+    {
+      "heroId": 17,
+      "hour": 1797876000,
+      "winCount": 82,
+      "matchCount": 180
+    },
+    {
+      "heroId": 18,
+      "hour": 1797876000,
+      "winCount": 132,
+      "matchCount": 257
+    },
+    {
+      "heroId": 19,
+      "hour": 1797876000,
+      "winCount": 101,
+      "matchCount": 203
+    },
+    {
+      "heroId": 20,
+      "hour": 1797876000,
+      "winCount": 112,
+      "matchCount": 195
+    },
+    {
+      "heroId": 21,
+      "hour": 1797876000,
+      "winCount": 334,
+      "matchCount": 669
+    },
+    {
+      "heroId": 22,
+      "hour": 1797876000,
+      "winCount": 136,
+      "matchCount": 245
+    },
+    {
+      "heroId": 23,
+      "hour": 1797876000,
+      "winCount": 231,
+      "matchCount": 509
+    },
+    {
+      "heroId": 25,
+      "hour": 1797876000,
+      "winCount": 206,
+      "matchCount": 523
+    },
+    {
+      "heroId": 26,
+      "hour": 1797876000,
+      "winCount": 221,
+      "matchCount": 477
+    },
+    {
+      "heroId": 27,
+      "hour": 1797876000,
+      "winCount": 157,
+      "matchCount": 286
+    },
+    {
+      "heroId": 28,
+      "hour": 1797876000,
+      "winCount": 44,
+      "matchCount": 96
+    },
+    {
+      "heroId": 29,
+      "hour": 1797876000,
+      "winCount": 68,
+      "matchCount": 143
+    },
+    {
+      "heroId": 30,
+      "hour": 1797876000,
+      "winCount": 192,
+      "matchCount": 354
+    },
+    {
+      "heroId": 31,
+      "hour": 1797876000,
+      "winCount": 115,
+      "matchCount": 207
+    },
+    {
+      "heroId": 32,
+      "hour": 1797876000,
+      "winCount": 118,
+      "matchCount": 209
+    },
+    {
+      "heroId": 33,
+      "hour": 1797876000,
+      "winCount": 48,
+      "matchCount": 86
+    },
+    {
+      "heroId": 34,
+      "hour": 1797876000,
+      "winCount": 69,
+      "matchCount": 139
+    },
+    {
+      "heroId": 35,
+      "hour": 1797876000,
+      "winCount": 352,
+      "matchCount": 779
+    },
+    {
+      "heroId": 36,
+      "hour": 1797876000,
+      "winCount": 86,
+      "matchCount": 161
+    },
+    {
+      "heroId": 37,
+      "hour": 1797876000,
+      "winCount": 57,
+      "matchCount": 109
+    },
+    {
+      "heroId": 38,
+      "hour": 1797876000,
+      "winCount": 48,
+      "matchCount": 117
+    },
+    {
+      "heroId": 39,
+      "hour": 1797876000,
+      "winCount": 99,
+      "matchCount": 190
+    },
+    {
+      "heroId": 40,
+      "hour": 1797876000,
+      "winCount": 185,
+      "matchCount": 412
+    },
+    {
+      "heroId": 41,
+      "hour": 1797876000,
+      "winCount": 112,
+      "matchCount": 202
+    },
+    {
+      "heroId": 42,
+      "hour": 1797876000,
+      "winCount": 107,
+      "matchCount": 212
+    },
+    {
+      "heroId": 43,
+      "hour": 1797876000,
+      "winCount": 38,
+      "matchCount": 80
+    },
+    {
+      "heroId": 44,
+      "hour": 1797876000,
+      "winCount": 178,
+      "matchCount": 331
+    },
+    {
+      "heroId": 45,
+      "hour": 1797876000,
+      "winCount": 31,
+      "matchCount": 81
+    },
+    {
+      "heroId": 46,
+      "hour": 1797876000,
+      "winCount": 67,
+      "matchCount": 143
+    },
+    {
+      "heroId": 47,
+      "hour": 1797876000,
+      "winCount": 73,
+      "matchCount": 155
+    },
+    {
+      "heroId": 48,
+      "hour": 1797876000,
+      "winCount": 87,
+      "matchCount": 208
+    },
+    {
+      "heroId": 49,
+      "hour": 1797876000,
+      "winCount": 64,
+      "matchCount": 127
+    },
+    {
+      "heroId": 50,
+      "hour": 1797876000,
+      "winCount": 224,
+      "matchCount": 436
+    },
+    {
+      "heroId": 51,
+      "hour": 1797876000,
+      "winCount": 32,
+      "matchCount": 61
+    },
+    {
+      "heroId": 52,
+      "hour": 1797876000,
+      "winCount": 23,
+      "matchCount": 39
+    },
+    {
+      "heroId": 53,
+      "hour": 1797876000,
+      "winCount": 67,
+      "matchCount": 160
+    },
+    {
+      "heroId": 54,
+      "hour": 1797876000,
+      "winCount": 103,
+      "matchCount": 207
+    },
+    {
+      "heroId": 55,
+      "hour": 1797876000,
+      "winCount": 134,
+      "matchCount": 296
+    },
+    {
+      "heroId": 56,
+      "hour": 1797876000,
+      "winCount": 99,
+      "matchCount": 193
+    },
+    {
+      "heroId": 57,
+      "hour": 1797876000,
+      "winCount": 112,
+      "matchCount": 196
+    },
+    {
+      "heroId": 58,
+      "hour": 1797876000,
+      "winCount": 40,
+      "matchCount": 90
+    },
+    {
+      "heroId": 59,
+      "hour": 1797876000,
+      "winCount": 44,
+      "matchCount": 110
+    },
+    {
+      "heroId": 60,
+      "hour": 1797876000,
+      "winCount": 82,
+      "matchCount": 142
+    },
+    {
+      "heroId": 61,
+      "hour": 1797876000,
+      "winCount": 75,
+      "matchCount": 150
+    },
+    {
+      "heroId": 62,
+      "hour": 1797876000,
+      "winCount": 58,
+      "matchCount": 123
+    },
+    {
+      "heroId": 63,
+      "hour": 1797876000,
+      "winCount": 87,
+      "matchCount": 171
+    },
+    {
+      "heroId": 64,
+      "hour": 1797876000,
+      "winCount": 79,
+      "matchCount": 147
+    },
+    {
+      "heroId": 65,
+      "hour": 1797876000,
+      "winCount": 33,
+      "matchCount": 87
+    },
+    {
+      "heroId": 66,
+      "hour": 1797876000,
+      "winCount": 21,
+      "matchCount": 51
+    },
+    {
+      "heroId": 67,
+      "hour": 1797876000,
+      "winCount": 90,
+      "matchCount": 160
+    },
+    {
+      "heroId": 68,
+      "hour": 1797876000,
+      "winCount": 122,
+      "matchCount": 224
+    },
+    {
+      "heroId": 69,
+      "hour": 1797876000,
+      "winCount": 39,
+      "matchCount": 81
+    },
+    {
+      "heroId": 70,
+      "hour": 1797876000,
+      "winCount": 189,
+      "matchCount": 377
+    },
+    {
+      "heroId": 71,
+      "hour": 1797876000,
+      "winCount": 234,
+      "matchCount": 576
+    },
+    {
+      "heroId": 72,
+      "hour": 1797876000,
+      "winCount": 173,
+      "matchCount": 409
+    },
+    {
+      "heroId": 73,
+      "hour": 1797876000,
+      "winCount": 37,
+      "matchCount": 75
+    },
+    {
+      "heroId": 74,
+      "hour": 1797876000,
+      "winCount": 329,
+      "matchCount": 711
+    },
+    {
+      "heroId": 75,
+      "hour": 1797876000,
+      "winCount": 103,
+      "matchCount": 193
+    },
+    {
+      "heroId": 76,
+      "hour": 1797876000,
+      "winCount": 33,
+      "matchCount": 90
+    },
+    {
+      "heroId": 77,
+      "hour": 1797876000,
+      "winCount": 49,
+      "matchCount": 105
+    },
+    {
+      "heroId": 78,
+      "hour": 1797876000,
+      "winCount": 27,
+      "matchCount": 58
+    },
+    {
+      "heroId": 79,
+      "hour": 1797876000,
+      "winCount": 53,
+      "matchCount": 100
+    },
+    {
+      "heroId": 80,
+      "hour": 1797876000,
+      "winCount": 16,
+      "matchCount": 37
+    },
+    {
+      "heroId": 81,
+      "hour": 1797876000,
+      "winCount": 34,
+      "matchCount": 66
+    },
+    {
+      "heroId": 82,
+      "hour": 1797876000,
+      "winCount": 39,
+      "matchCount": 61
+    },
+    {
+      "heroId": 83,
+      "hour": 1797876000,
+      "winCount": 12,
+      "matchCount": 34
+    },
+    {
+      "heroId": 84,
+      "hour": 1797876000,
+      "winCount": 180,
+      "matchCount": 344
+    },
+    {
+      "heroId": 85,
+      "hour": 1797876000,
+      "winCount": 101,
+      "matchCount": 198
+    },
+    {
+      "heroId": 86,
+      "hour": 1797876000,
+      "winCount": 189,
+      "matchCount": 444
+    },
+    {
+      "heroId": 87,
+      "hour": 1797876000,
+      "winCount": 67,
+      "matchCount": 143
+    },
+    {
+      "heroId": 88,
+      "hour": 1797876000,
+      "winCount": 101,
+      "matchCount": 169
+    },
+    {
+      "heroId": 89,
+      "hour": 1797876000,
+      "winCount": 28,
+      "matchCount": 42
+    },
+    {
+      "heroId": 90,
+      "hour": 1797876000,
+      "winCount": 159,
+      "matchCount": 327
+    },
+    {
+      "heroId": 91,
+      "hour": 1797876000,
+      "winCount": 56,
+      "matchCount": 111
+    },
+    {
+      "heroId": 92,
+      "hour": 1797876000,
+      "winCount": 31,
+      "matchCount": 55
+    },
+    {
+      "heroId": 93,
+      "hour": 1797876000,
+      "winCount": 120,
+      "matchCount": 222
+    },
+    {
+      "heroId": 94,
+      "hour": 1797876000,
+      "winCount": 19,
+      "matchCount": 44
+    },
+    {
+      "heroId": 95,
+      "hour": 1797876000,
+      "winCount": 138,
+      "matchCount": 282
+    },
+    {
+      "heroId": 96,
+      "hour": 1797876000,
+      "winCount": 28,
+      "matchCount": 64
+    },
+    {
+      "heroId": 97,
+      "hour": 1797876000,
+      "winCount": 191,
+      "matchCount": 372
+    },
+    {
+      "heroId": 98,
+      "hour": 1797876000,
+      "winCount": 187,
+      "matchCount": 396
+    },
+    {
+      "heroId": 99,
+      "hour": 1797876000,
+      "winCount": 70,
+      "matchCount": 145
+    },
+    {
+      "heroId": 100,
+      "hour": 1797876000,
+      "winCount": 55,
+      "matchCount": 117
+    },
+    {
+      "heroId": 101,
+      "hour": 1797876000,
+      "winCount": 108,
+      "matchCount": 241
+    },
+    {
+      "heroId": 102,
+      "hour": 1797876000,
+      "winCount": 146,
+      "matchCount": 266
+    },
+    {
+      "heroId": 103,
+      "hour": 1797876000,
+      "winCount": 17,
+      "matchCount": 53
+    },
+    {
+      "heroId": 104,
+      "hour": 1797876000,
+      "winCount": 396,
+      "matchCount": 745
+    },
+    {
+      "heroId": 105,
+      "hour": 1797876000,
+      "winCount": 231,
+      "matchCount": 424
+    },
+    {
+      "heroId": 106,
+      "hour": 1797876000,
+      "winCount": 41,
+      "matchCount": 93
+    },
+    {
+      "heroId": 107,
+      "hour": 1797876000,
+      "winCount": 20,
+      "matchCount": 62
+    },
+    {
+      "heroId": 108,
+      "hour": 1797876000,
+      "winCount": 25,
+      "matchCount": 47
+    },
+    {
+      "heroId": 109,
+      "hour": 1797876000,
+      "winCount": 42,
+      "matchCount": 93
+    },
+    {
+      "heroId": 110,
+      "hour": 1797876000,
+      "winCount": 33,
+      "matchCount": 66
+    },
+    {
+      "heroId": 111,
+      "hour": 1797876000,
+      "winCount": 144,
+      "matchCount": 307
+    },
+    {
+      "heroId": 112,
+      "hour": 1797876000,
+      "winCount": 60,
+      "matchCount": 114
+    },
+    {
+      "heroId": 113,
+      "hour": 1797876000,
+      "winCount": 177,
+      "matchCount": 364
+    },
+    {
+      "heroId": 114,
+      "hour": 1797876000,
+      "winCount": 175,
+      "matchCount": 389
+    },
+    {
+      "heroId": 119,
+      "hour": 1797876000,
+      "winCount": 77,
+      "matchCount": 153
+    },
+    {
+      "heroId": 120,
+      "hour": 1797876000,
+      "winCount": 27,
+      "matchCount": 52
+    },
+    {
+      "heroId": 121,
+      "hour": 1797876000,
+      "winCount": 104,
+      "matchCount": 199
+    },
+    {
+      "heroId": 123,
+      "hour": 1797876000,
+      "winCount": 251,
+      "matchCount": 560
+    },
+    {
+      "heroId": 126,
+      "hour": 1797876000,
+      "winCount": 271,
+      "matchCount": 521
+    },
+    {
+      "heroId": 128,
+      "hour": 1797876000,
+      "winCount": 238,
+      "matchCount": 528
+    },
+    {
+      "heroId": 129,
+      "hour": 1797876000,
+      "winCount": 181,
+      "matchCount": 354
+    },
+    {
+      "heroId": 131,
+      "hour": 1797876000,
+      "winCount": 110,
+      "matchCount": 231
+    },
+    {
+      "heroId": 135,
+      "hour": 1797876000,
+      "winCount": 201,
+      "matchCount": 374
+    },
+    {
+      "heroId": 136,
+      "hour": 1797876000,
+      "winCount": 170,
+      "matchCount": 320
+    },
+    {
+      "heroId": 137,
+      "hour": 1797876000,
+      "winCount": 106,
+      "matchCount": 215
+    },
+    {
+      "heroId": 138,
+      "hour": 1797876000,
+      "winCount": 161,
+      "matchCount": 382
+    },
+    {
+      "heroId": 145,
+      "hour": 1797876000,
+      "winCount": 205,
+      "matchCount": 454
+    },
+    {
+      "heroId": 150,
+      "hour": 1797876000,
+      "winCount": 518,
+      "matchCount": 1037
+    },
+    {
+      "heroId": 155,
+      "hour": 1797876000,
+      "winCount": 117,
+      "matchCount": 226
+    },
+    {
+      "heroId": 1,
+      "hour": 1797879600,
+      "winCount": 133,
+      "matchCount": 266
+    },
+    {
+      "heroId": 2,
+      "hour": 1797879600,
+      "winCount": 231,
+      "matchCount": 481
+    },
+    {
+      "heroId": 3,
+      "hour": 1797879600,
+      "winCount": 33,
+      "matchCount": 57
+    },
+    {
+      "heroId": 4,
+      "hour": 1797879600,
+      "winCount": 37,
+      "matchCount": 79
+    },
+    {
+      "heroId": 5,
+      "hour": 1797879600,
+      "winCount": 193,
+      "matchCount": 433
+    },
+    {
+      "heroId": 6,
+      "hour": 1797879600,
+      "winCount": 102,
+      "matchCount": 217
+    },
+    {
+      "heroId": 7,
+      "hour": 1797879600,
+      "winCount": 205,
+      "matchCount": 399
+    },
+    {
+      "heroId": 8,
+      "hour": 1797879600,
+      "winCount": 96,
+      "matchCount": 171
+    },
+    {
+      "heroId": 9,
+      "hour": 1797879600,
+      "winCount": 159,
+      "matchCount": 308
+    },
+    {
+      "heroId": 10,
+      "hour": 1797879600,
+      "winCount": 72,
+      "matchCount": 162
+    },
+    {
+      "heroId": 11,
+      "hour": 1797879600,
+      "winCount": 160,
+      "matchCount": 327
+    },
+    {
+      "heroId": 12,
+      "hour": 1797879600,
+      "winCount": 96,
+      "matchCount": 189
+    },
+    {
+      "heroId": 13,
+      "hour": 1797879600,
+      "winCount": 29,
+      "matchCount": 64
+    },
+    {
+      "heroId": 14,
+      "hour": 1797879600,
+      "winCount": 257,
+      "matchCount": 608
+    },
+    {
+      "heroId": 15,
+      "hour": 1797879600,
+      "winCount": 34,
+      "matchCount": 77
+    },
+    {
+      "heroId": 16,
+      "hour": 1797879600,
+      "winCount": 125,
+      "matchCount": 228
+    },
+    {
+      "heroId": 17,
+      "hour": 1797879600,
+      "winCount": 88,
+      "matchCount": 155
+    },
+    {
+      "heroId": 18,
+      "hour": 1797879600,
+      "winCount": 117,
+      "matchCount": 217
+    },
+    {
+      "heroId": 19,
+      "hour": 1797879600,
+      "winCount": 75,
+      "matchCount": 167
+    },
+    {
+      "heroId": 20,
+      "hour": 1797879600,
+      "winCount": 99,
+      "matchCount": 176
+    },
+    {
+      "heroId": 21,
+      "hour": 1797879600,
+      "winCount": 277,
+      "matchCount": 557
+    },
+    {
+      "heroId": 22,
+      "hour": 1797879600,
+      "winCount": 85,
+      "matchCount": 180
+    },
+    {
+      "heroId": 23,
+      "hour": 1797879600,
+      "winCount": 175,
+      "matchCount": 393
+    },
+    {
+      "heroId": 25,
+      "hour": 1797879600,
+      "winCount": 152,
+      "matchCount": 408
+    },
+    {
+      "heroId": 26,
+      "hour": 1797879600,
+      "winCount": 184,
+      "matchCount": 385
+    },
+    {
+      "heroId": 27,
+      "hour": 1797879600,
+      "winCount": 116,
+      "matchCount": 239
+    },
+    {
+      "heroId": 28,
+      "hour": 1797879600,
+      "winCount": 52,
+      "matchCount": 105
+    },
+    {
+      "heroId": 29,
+      "hour": 1797879600,
+      "winCount": 88,
+      "matchCount": 163
+    },
+    {
+      "heroId": 30,
+      "hour": 1797879600,
+      "winCount": 146,
+      "matchCount": 299
+    },
+    {
+      "heroId": 31,
+      "hour": 1797879600,
+      "winCount": 122,
+      "matchCount": 203
+    },
+    {
+      "heroId": 32,
+      "hour": 1797879600,
+      "winCount": 86,
+      "matchCount": 176
+    },
+    {
+      "heroId": 33,
+      "hour": 1797879600,
+      "winCount": 29,
+      "matchCount": 65
+    },
+    {
+      "heroId": 34,
+      "hour": 1797879600,
+      "winCount": 45,
+      "matchCount": 113
+    },
+    {
+      "heroId": 35,
+      "hour": 1797879600,
+      "winCount": 301,
+      "matchCount": 682
+    },
+    {
+      "heroId": 36,
+      "hour": 1797879600,
+      "winCount": 64,
+      "matchCount": 138
+    },
+    {
+      "heroId": 37,
+      "hour": 1797879600,
+      "winCount": 56,
+      "matchCount": 118
+    },
+    {
+      "heroId": 38,
+      "hour": 1797879600,
+      "winCount": 52,
+      "matchCount": 97
+    },
+    {
+      "heroId": 39,
+      "hour": 1797879600,
+      "winCount": 78,
+      "matchCount": 172
+    },
+    {
+      "heroId": 40,
+      "hour": 1797879600,
+      "winCount": 141,
+      "matchCount": 307
+    },
+    {
+      "heroId": 41,
+      "hour": 1797879600,
+      "winCount": 91,
+      "matchCount": 184
+    },
+    {
+      "heroId": 42,
+      "hour": 1797879600,
+      "winCount": 112,
+      "matchCount": 194
+    },
+    {
+      "heroId": 43,
+      "hour": 1797879600,
+      "winCount": 25,
+      "matchCount": 54
+    },
+    {
+      "heroId": 44,
+      "hour": 1797879600,
+      "winCount": 154,
+      "matchCount": 305
+    },
+    {
+      "heroId": 45,
+      "hour": 1797879600,
+      "winCount": 42,
+      "matchCount": 82
+    },
+    {
+      "heroId": 46,
+      "hour": 1797879600,
+      "winCount": 42,
+      "matchCount": 99
+    },
+    {
+      "heroId": 47,
+      "hour": 1797879600,
+      "winCount": 69,
+      "matchCount": 142
+    },
+    {
+      "heroId": 48,
+      "hour": 1797879600,
+      "winCount": 75,
+      "matchCount": 183
+    },
+    {
+      "heroId": 49,
+      "hour": 1797879600,
+      "winCount": 49,
+      "matchCount": 106
+    },
+    {
+      "heroId": 50,
+      "hour": 1797879600,
+      "winCount": 203,
+      "matchCount": 411
+    },
+    {
+      "heroId": 51,
+      "hour": 1797879600,
+      "winCount": 36,
+      "matchCount": 62
+    },
+    {
+      "heroId": 52,
+      "hour": 1797879600,
+      "winCount": 15,
+      "matchCount": 36
+    },
+    {
+      "heroId": 53,
+      "hour": 1797879600,
+      "winCount": 54,
+      "matchCount": 119
+    },
+    {
+      "heroId": 54,
+      "hour": 1797879600,
+      "winCount": 76,
+      "matchCount": 172
+    },
+    {
+      "heroId": 55,
+      "hour": 1797879600,
+      "winCount": 119,
+      "matchCount": 242
+    },
+    {
+      "heroId": 56,
+      "hour": 1797879600,
+      "winCount": 81,
+      "matchCount": 142
+    },
+    {
+      "heroId": 57,
+      "hour": 1797879600,
+      "winCount": 94,
+      "matchCount": 177
+    },
+    {
+      "heroId": 58,
+      "hour": 1797879600,
+      "winCount": 36,
+      "matchCount": 77
+    },
+    {
+      "heroId": 59,
+      "hour": 1797879600,
+      "winCount": 33,
+      "matchCount": 75
+    },
+    {
+      "heroId": 60,
+      "hour": 1797879600,
+      "winCount": 73,
+      "matchCount": 122
+    },
+    {
+      "heroId": 61,
+      "hour": 1797879600,
+      "winCount": 66,
+      "matchCount": 134
+    },
+    {
+      "heroId": 62,
+      "hour": 1797879600,
+      "winCount": 39,
+      "matchCount": 78
+    },
+    {
+      "heroId": 63,
+      "hour": 1797879600,
+      "winCount": 84,
+      "matchCount": 172
+    },
+    {
+      "heroId": 64,
+      "hour": 1797879600,
+      "winCount": 62,
+      "matchCount": 121
+    },
+    {
+      "heroId": 65,
+      "hour": 1797879600,
+      "winCount": 33,
+      "matchCount": 81
+    },
+    {
+      "heroId": 66,
+      "hour": 1797879600,
+      "winCount": 19,
+      "matchCount": 47
+    },
+    {
+      "heroId": 67,
+      "hour": 1797879600,
+      "winCount": 85,
+      "matchCount": 142
+    },
+    {
+      "heroId": 68,
+      "hour": 1797879600,
+      "winCount": 105,
+      "matchCount": 190
+    },
+    {
+      "heroId": 69,
+      "hour": 1797879600,
+      "winCount": 26,
+      "matchCount": 58
+    },
+    {
+      "heroId": 70,
+      "hour": 1797879600,
+      "winCount": 155,
+      "matchCount": 311
+    },
+    {
+      "heroId": 71,
+      "hour": 1797879600,
+      "winCount": 180,
+      "matchCount": 457
+    },
+    {
+      "heroId": 72,
+      "hour": 1797879600,
+      "winCount": 158,
+      "matchCount": 366
+    },
+    {
+      "heroId": 73,
+      "hour": 1797879600,
+      "winCount": 33,
+      "matchCount": 70
+    },
+    {
+      "heroId": 74,
+      "hour": 1797879600,
+      "winCount": 281,
+      "matchCount": 598
+    },
+    {
+      "heroId": 75,
+      "hour": 1797879600,
+      "winCount": 86,
+      "matchCount": 152
+    },
+    {
+      "heroId": 76,
+      "hour": 1797879600,
+      "winCount": 37,
+      "matchCount": 80
+    },
+    {
+      "heroId": 77,
+      "hour": 1797879600,
+      "winCount": 53,
+      "matchCount": 93
+    },
+    {
+      "heroId": 78,
+      "hour": 1797879600,
+      "winCount": 30,
+      "matchCount": 49
+    },
+    {
+      "heroId": 79,
+      "hour": 1797879600,
+      "winCount": 36,
+      "matchCount": 78
+    },
+    {
+      "heroId": 80,
+      "hour": 1797879600,
+      "winCount": 12,
+      "matchCount": 25
+    },
+    {
+      "heroId": 81,
+      "hour": 1797879600,
+      "winCount": 26,
+      "matchCount": 57
+    },
+    {
+      "heroId": 82,
+      "hour": 1797879600,
+      "winCount": 35,
+      "matchCount": 69
+    },
+    {
+      "heroId": 83,
+      "hour": 1797879600,
+      "winCount": 12,
+      "matchCount": 29
+    },
+    {
+      "heroId": 84,
+      "hour": 1797879600,
+      "winCount": 149,
+      "matchCount": 299
+    },
+    {
+      "heroId": 85,
+      "hour": 1797879600,
+      "winCount": 77,
+      "matchCount": 156
+    },
+    {
+      "heroId": 86,
+      "hour": 1797879600,
+      "winCount": 176,
+      "matchCount": 384
+    },
+    {
+      "heroId": 87,
+      "hour": 1797879600,
+      "winCount": 75,
+      "matchCount": 134
+    },
+    {
+      "heroId": 88,
+      "hour": 1797879600,
+      "winCount": 80,
+      "matchCount": 128
+    },
+    {
+      "heroId": 89,
+      "hour": 1797879600,
+      "winCount": 15,
+      "matchCount": 38
+    },
+    {
+      "heroId": 90,
+      "hour": 1797879600,
+      "winCount": 119,
+      "matchCount": 264
+    },
+    {
+      "heroId": 91,
+      "hour": 1797879600,
+      "winCount": 47,
+      "matchCount": 100
+    },
+    {
+      "heroId": 92,
+      "hour": 1797879600,
+      "winCount": 31,
+      "matchCount": 54
+    },
+    {
+      "heroId": 93,
+      "hour": 1797879600,
+      "winCount": 85,
+      "matchCount": 179
+    },
+    {
+      "heroId": 94,
+      "hour": 1797879600,
+      "winCount": 22,
+      "matchCount": 50
+    },
+    {
+      "heroId": 95,
+      "hour": 1797879600,
+      "winCount": 139,
+      "matchCount": 279
+    },
+    {
+      "heroId": 96,
+      "hour": 1797879600,
+      "winCount": 24,
+      "matchCount": 46
+    },
+    {
+      "heroId": 97,
+      "hour": 1797879600,
+      "winCount": 146,
+      "matchCount": 300
+    },
+    {
+      "heroId": 98,
+      "hour": 1797879600,
+      "winCount": 174,
+      "matchCount": 346
+    },
+    {
+      "heroId": 99,
+      "hour": 1797879600,
+      "winCount": 87,
+      "matchCount": 143
+    },
+    {
+      "heroId": 100,
+      "hour": 1797879600,
+      "winCount": 41,
+      "matchCount": 97
+    },
+    {
+      "heroId": 101,
+      "hour": 1797879600,
+      "winCount": 108,
+      "matchCount": 216
+    },
+    {
+      "heroId": 102,
+      "hour": 1797879600,
+      "winCount": 130,
+      "matchCount": 242
+    },
+    {
+      "heroId": 103,
+      "hour": 1797879600,
+      "winCount": 21,
+      "matchCount": 43
+    },
+    {
+      "heroId": 104,
+      "hour": 1797879600,
+      "winCount": 306,
+      "matchCount": 612
+    },
+    {
+      "heroId": 105,
+      "hour": 1797879600,
+      "winCount": 160,
+      "matchCount": 320
+    },
+    {
+      "heroId": 106,
+      "hour": 1797879600,
+      "winCount": 45,
+      "matchCount": 82
+    },
+    {
+      "heroId": 107,
+      "hour": 1797879600,
+      "winCount": 25,
+      "matchCount": 51
+    },
+    {
+      "heroId": 108,
+      "hour": 1797879600,
+      "winCount": 22,
+      "matchCount": 47
+    },
+    {
+      "heroId": 109,
+      "hour": 1797879600,
+      "winCount": 32,
+      "matchCount": 84
+    },
+    {
+      "heroId": 110,
+      "hour": 1797879600,
+      "winCount": 39,
+      "matchCount": 80
+    },
+    {
+      "heroId": 111,
+      "hour": 1797879600,
+      "winCount": 102,
+      "matchCount": 214
+    },
+    {
+      "heroId": 112,
+      "hour": 1797879600,
+      "winCount": 42,
+      "matchCount": 84
+    },
+    {
+      "heroId": 113,
+      "hour": 1797879600,
+      "winCount": 166,
+      "matchCount": 341
+    },
+    {
+      "heroId": 114,
+      "hour": 1797879600,
+      "winCount": 175,
+      "matchCount": 314
+    },
+    {
+      "heroId": 119,
+      "hour": 1797879600,
+      "winCount": 63,
+      "matchCount": 137
+    },
+    {
+      "heroId": 120,
+      "hour": 1797879600,
+      "winCount": 30,
+      "matchCount": 54
+    },
+    {
+      "heroId": 121,
+      "hour": 1797879600,
+      "winCount": 96,
+      "matchCount": 183
+    },
+    {
+      "heroId": 123,
+      "hour": 1797879600,
+      "winCount": 209,
+      "matchCount": 468
+    },
+    {
+      "heroId": 126,
+      "hour": 1797879600,
+      "winCount": 218,
+      "matchCount": 480
+    },
+    {
+      "heroId": 128,
+      "hour": 1797879600,
+      "winCount": 187,
+      "matchCount": 451
+    },
+    {
+      "heroId": 129,
+      "hour": 1797879600,
+      "winCount": 153,
+      "matchCount": 333
+    },
+    {
+      "heroId": 131,
+      "hour": 1797879600,
+      "winCount": 101,
+      "matchCount": 202
+    },
+    {
+      "heroId": 135,
+      "hour": 1797879600,
+      "winCount": 165,
+      "matchCount": 326
+    },
+    {
+      "heroId": 136,
+      "hour": 1797879600,
+      "winCount": 150,
+      "matchCount": 275
+    },
+    {
+      "heroId": 137,
+      "hour": 1797879600,
+      "winCount": 74,
+      "matchCount": 149
+    },
+    {
+      "heroId": 138,
+      "hour": 1797879600,
+      "winCount": 153,
+      "matchCount": 324
+    },
+    {
+      "heroId": 145,
+      "hour": 1797879600,
+      "winCount": 163,
+      "matchCount": 361
+    },
+    {
+      "heroId": 150,
+      "hour": 1797879600,
+      "winCount": 439,
+      "matchCount": 884
+    },
+    {
+      "heroId": 155,
+      "hour": 1797879600,
+      "winCount": 77,
+      "matchCount": 172
+    },
+    {
+      "heroId": 1,
+      "hour": 1797883200,
+      "winCount": 122,
+      "matchCount": 250
+    },
+    {
+      "heroId": 2,
+      "hour": 1797883200,
+      "winCount": 226,
+      "matchCount": 474
+    },
+    {
+      "heroId": 3,
+      "hour": 1797883200,
+      "winCount": 36,
+      "matchCount": 64
+    },
+    {
+      "heroId": 4,
+      "hour": 1797883200,
+      "winCount": 46,
+      "matchCount": 91
+    },
+    {
+      "heroId": 5,
+      "hour": 1797883200,
+      "winCount": 172,
+      "matchCount": 380
+    },
+    {
+      "heroId": 6,
+      "hour": 1797883200,
+      "winCount": 83,
+      "matchCount": 190
+    },
+    {
+      "heroId": 7,
+      "hour": 1797883200,
+      "winCount": 209,
+      "matchCount": 401
+    },
+    {
+      "heroId": 8,
+      "hour": 1797883200,
+      "winCount": 80,
+      "matchCount": 157
+    },
+    {
+      "heroId": 9,
+      "hour": 1797883200,
+      "winCount": 131,
+      "matchCount": 266
+    },
+    {
+      "heroId": 10,
+      "hour": 1797883200,
+      "winCount": 76,
+      "matchCount": 140
+    },
+    {
+      "heroId": 11,
+      "hour": 1797883200,
+      "winCount": 152,
+      "matchCount": 297
+    },
+    {
+      "heroId": 12,
+      "hour": 1797883200,
+      "winCount": 87,
+      "matchCount": 168
+    },
+    {
+      "heroId": 13,
+      "hour": 1797883200,
+      "winCount": 37,
+      "matchCount": 74
+    },
+    {
+      "heroId": 14,
+      "hour": 1797883200,
+      "winCount": 285,
+      "matchCount": 578
+    },
+    {
+      "heroId": 15,
+      "hour": 1797883200,
+      "winCount": 30,
+      "matchCount": 57
+    },
+    {
+      "heroId": 16,
+      "hour": 1797883200,
+      "winCount": 104,
+      "matchCount": 213
+    },
+    {
+      "heroId": 17,
+      "hour": 1797883200,
+      "winCount": 69,
+      "matchCount": 128
+    },
+    {
+      "heroId": 18,
+      "hour": 1797883200,
+      "winCount": 91,
+      "matchCount": 186
+    },
+    {
+      "heroId": 19,
+      "hour": 1797883200,
+      "winCount": 86,
+      "matchCount": 169
+    },
+    {
+      "heroId": 20,
+      "hour": 1797883200,
+      "winCount": 74,
+      "matchCount": 160
+    },
+    {
+      "heroId": 21,
+      "hour": 1797883200,
+      "winCount": 251,
+      "matchCount": 545
+    },
+    {
+      "heroId": 22,
+      "hour": 1797883200,
+      "winCount": 93,
+      "matchCount": 199
+    },
+    {
+      "heroId": 23,
+      "hour": 1797883200,
+      "winCount": 165,
+      "matchCount": 339
+    },
+    {
+      "heroId": 25,
+      "hour": 1797883200,
+      "winCount": 173,
+      "matchCount": 391
+    },
+    {
+      "heroId": 26,
+      "hour": 1797883200,
+      "winCount": 198,
+      "matchCount": 348
+    },
+    {
+      "heroId": 27,
+      "hour": 1797883200,
+      "winCount": 131,
+      "matchCount": 251
+    },
+    {
+      "heroId": 28,
+      "hour": 1797883200,
+      "winCount": 45,
+      "matchCount": 82
+    },
+    {
+      "heroId": 29,
+      "hour": 1797883200,
+      "winCount": 62,
+      "matchCount": 119
+    },
+    {
+      "heroId": 30,
+      "hour": 1797883200,
+      "winCount": 135,
+      "matchCount": 267
+    },
+    {
+      "heroId": 31,
+      "hour": 1797883200,
+      "winCount": 91,
+      "matchCount": 177
+    },
+    {
+      "heroId": 32,
+      "hour": 1797883200,
+      "winCount": 77,
+      "matchCount": 162
+    },
+    {
+      "heroId": 33,
+      "hour": 1797883200,
+      "winCount": 43,
+      "matchCount": 81
+    },
+    {
+      "heroId": 34,
+      "hour": 1797883200,
+      "winCount": 37,
+      "matchCount": 90
+    },
+    {
+      "heroId": 35,
+      "hour": 1797883200,
+      "winCount": 274,
+      "matchCount": 579
+    },
+    {
+      "heroId": 36,
+      "hour": 1797883200,
+      "winCount": 55,
+      "matchCount": 145
+    },
+    {
+      "heroId": 37,
+      "hour": 1797883200,
+      "winCount": 65,
+      "matchCount": 110
+    },
+    {
+      "heroId": 38,
+      "hour": 1797883200,
+      "winCount": 56,
+      "matchCount": 108
+    },
+    {
+      "heroId": 39,
+      "hour": 1797883200,
+      "winCount": 86,
+      "matchCount": 183
+    },
+    {
+      "heroId": 40,
+      "hour": 1797883200,
+      "winCount": 149,
+      "matchCount": 314
+    },
+    {
+      "heroId": 41,
+      "hour": 1797883200,
+      "winCount": 112,
+      "matchCount": 197
+    },
+    {
+      "heroId": 42,
+      "hour": 1797883200,
+      "winCount": 92,
+      "matchCount": 163
+    },
+    {
+      "heroId": 43,
+      "hour": 1797883200,
+      "winCount": 26,
+      "matchCount": 69
+    },
+    {
+      "heroId": 44,
+      "hour": 1797883200,
+      "winCount": 145,
+      "matchCount": 278
+    },
+    {
+      "heroId": 45,
+      "hour": 1797883200,
+      "winCount": 20,
+      "matchCount": 57
+    },
+    {
+      "heroId": 46,
+      "hour": 1797883200,
+      "winCount": 43,
+      "matchCount": 91
+    },
+    {
+      "heroId": 47,
+      "hour": 1797883200,
+      "winCount": 61,
+      "matchCount": 134
+    },
+    {
+      "heroId": 48,
+      "hour": 1797883200,
+      "winCount": 76,
+      "matchCount": 137
+    },
+    {
+      "heroId": 49,
+      "hour": 1797883200,
+      "winCount": 56,
+      "matchCount": 92
+    },
+    {
+      "heroId": 50,
+      "hour": 1797883200,
+      "winCount": 157,
+      "matchCount": 336
+    },
+    {
+      "heroId": 51,
+      "hour": 1797883200,
+      "winCount": 21,
+      "matchCount": 46
+    },
+    {
+      "heroId": 52,
+      "hour": 1797883200,
+      "winCount": 13,
+      "matchCount": 27
+    },
+    {
+      "heroId": 53,
+      "hour": 1797883200,
+      "winCount": 47,
+      "matchCount": 115
+    },
+    {
+      "heroId": 54,
+      "hour": 1797883200,
+      "winCount": 95,
+      "matchCount": 183
+    },
+    {
+      "heroId": 55,
+      "hour": 1797883200,
+      "winCount": 106,
+      "matchCount": 236
+    },
+    {
+      "heroId": 56,
+      "hour": 1797883200,
+      "winCount": 75,
+      "matchCount": 143
+    },
+    {
+      "heroId": 57,
+      "hour": 1797883200,
+      "winCount": 76,
+      "matchCount": 142
+    },
+    {
+      "heroId": 58,
+      "hour": 1797883200,
+      "winCount": 46,
+      "matchCount": 75
+    },
+    {
+      "heroId": 59,
+      "hour": 1797883200,
+      "winCount": 36,
+      "matchCount": 76
+    },
+    {
+      "heroId": 60,
+      "hour": 1797883200,
+      "winCount": 67,
+      "matchCount": 120
+    },
+    {
+      "heroId": 61,
+      "hour": 1797883200,
+      "winCount": 48,
+      "matchCount": 100
+    },
+    {
+      "heroId": 62,
+      "hour": 1797883200,
+      "winCount": 45,
+      "matchCount": 87
+    },
+    {
+      "heroId": 63,
+      "hour": 1797883200,
+      "winCount": 64,
+      "matchCount": 136
+    },
+    {
+      "heroId": 64,
+      "hour": 1797883200,
+      "winCount": 67,
+      "matchCount": 119
+    },
+    {
+      "heroId": 65,
+      "hour": 1797883200,
+      "winCount": 35,
+      "matchCount": 73
+    },
+    {
+      "heroId": 66,
+      "hour": 1797883200,
+      "winCount": 21,
+      "matchCount": 44
+    },
+    {
+      "heroId": 67,
+      "hour": 1797883200,
+      "winCount": 72,
+      "matchCount": 144
+    },
+    {
+      "heroId": 68,
+      "hour": 1797883200,
+      "winCount": 84,
+      "matchCount": 178
+    },
+    {
+      "heroId": 69,
+      "hour": 1797883200,
+      "winCount": 28,
+      "matchCount": 62
+    },
+    {
+      "heroId": 70,
+      "hour": 1797883200,
+      "winCount": 135,
+      "matchCount": 279
+    },
+    {
+      "heroId": 71,
+      "hour": 1797883200,
+      "winCount": 176,
+      "matchCount": 444
+    },
+    {
+      "heroId": 72,
+      "hour": 1797883200,
+      "winCount": 125,
+      "matchCount": 307
+    },
+    {
+      "heroId": 73,
+      "hour": 1797883200,
+      "winCount": 32,
+      "matchCount": 67
+    },
+    {
+      "heroId": 74,
+      "hour": 1797883200,
+      "winCount": 230,
+      "matchCount": 544
+    },
+    {
+      "heroId": 75,
+      "hour": 1797883200,
+      "winCount": 99,
+      "matchCount": 176
+    },
+    {
+      "heroId": 76,
+      "hour": 1797883200,
+      "winCount": 33,
+      "matchCount": 65
+    },
+    {
+      "heroId": 77,
+      "hour": 1797883200,
+      "winCount": 45,
+      "matchCount": 84
+    },
+    {
+      "heroId": 78,
+      "hour": 1797883200,
+      "winCount": 26,
+      "matchCount": 48
+    },
+    {
+      "heroId": 79,
+      "hour": 1797883200,
+      "winCount": 39,
+      "matchCount": 80
+    },
+    {
+      "heroId": 80,
+      "hour": 1797883200,
+      "winCount": 20,
+      "matchCount": 34
+    },
+    {
+      "heroId": 81,
+      "hour": 1797883200,
+      "winCount": 36,
+      "matchCount": 65
+    },
+    {
+      "heroId": 82,
+      "hour": 1797883200,
+      "winCount": 37,
+      "matchCount": 66
+    },
+    {
+      "heroId": 83,
+      "hour": 1797883200,
+      "winCount": 15,
+      "matchCount": 30
+    },
+    {
+      "heroId": 84,
+      "hour": 1797883200,
+      "winCount": 122,
+      "matchCount": 238
+    },
+    {
+      "heroId": 85,
+      "hour": 1797883200,
+      "winCount": 73,
+      "matchCount": 153
+    },
+    {
+      "heroId": 86,
+      "hour": 1797883200,
+      "winCount": 164,
+      "matchCount": 350
+    },
+    {
+      "heroId": 87,
+      "hour": 1797883200,
+      "winCount": 65,
+      "matchCount": 123
+    },
+    {
+      "heroId": 88,
+      "hour": 1797883200,
+      "winCount": 59,
+      "matchCount": 99
+    },
+    {
+      "heroId": 89,
+      "hour": 1797883200,
+      "winCount": 17,
+      "matchCount": 37
+    },
+    {
+      "heroId": 90,
+      "hour": 1797883200,
+      "winCount": 107,
+      "matchCount": 221
+    },
+    {
+      "heroId": 91,
+      "hour": 1797883200,
+      "winCount": 48,
+      "matchCount": 91
+    },
+    {
+      "heroId": 92,
+      "hour": 1797883200,
+      "winCount": 19,
+      "matchCount": 38
+    },
+    {
+      "heroId": 93,
+      "hour": 1797883200,
+      "winCount": 96,
+      "matchCount": 195
+    },
+    {
+      "heroId": 94,
+      "hour": 1797883200,
+      "winCount": 21,
+      "matchCount": 41
+    },
+    {
+      "heroId": 95,
+      "hour": 1797883200,
+      "winCount": 90,
+      "matchCount": 199
+    },
+    {
+      "heroId": 96,
+      "hour": 1797883200,
+      "winCount": 23,
+      "matchCount": 53
+    },
+    {
+      "heroId": 97,
+      "hour": 1797883200,
+      "winCount": 167,
+      "matchCount": 279
+    },
+    {
+      "heroId": 98,
+      "hour": 1797883200,
+      "winCount": 147,
+      "matchCount": 325
+    },
+    {
+      "heroId": 99,
+      "hour": 1797883200,
+      "winCount": 62,
+      "matchCount": 125
+    },
+    {
+      "heroId": 100,
+      "hour": 1797883200,
+      "winCount": 40,
+      "matchCount": 93
+    },
+    {
+      "heroId": 101,
+      "hour": 1797883200,
+      "winCount": 90,
+      "matchCount": 203
+    },
+    {
+      "heroId": 102,
+      "hour": 1797883200,
+      "winCount": 107,
+      "matchCount": 202
+    },
+    {
+      "heroId": 103,
+      "hour": 1797883200,
+      "winCount": 28,
+      "matchCount": 49
+    },
+    {
+      "heroId": 104,
+      "hour": 1797883200,
+      "winCount": 280,
+      "matchCount": 560
+    },
+    {
+      "heroId": 105,
+      "hour": 1797883200,
+      "winCount": 151,
+      "matchCount": 327
+    },
+    {
+      "heroId": 106,
+      "hour": 1797883200,
+      "winCount": 27,
+      "matchCount": 79
+    },
+    {
+      "heroId": 107,
+      "hour": 1797883200,
+      "winCount": 24,
+      "matchCount": 49
+    },
+    {
+      "heroId": 108,
+      "hour": 1797883200,
+      "winCount": 21,
+      "matchCount": 47
+    },
+    {
+      "heroId": 109,
+      "hour": 1797883200,
+      "winCount": 33,
+      "matchCount": 63
+    },
+    {
+      "heroId": 110,
+      "hour": 1797883200,
+      "winCount": 28,
+      "matchCount": 69
+    },
+    {
+      "heroId": 111,
+      "hour": 1797883200,
+      "winCount": 95,
+      "matchCount": 214
+    },
+    {
+      "heroId": 112,
+      "hour": 1797883200,
+      "winCount": 46,
+      "matchCount": 82
+    },
+    {
+      "heroId": 113,
+      "hour": 1797883200,
+      "winCount": 136,
+      "matchCount": 290
+    },
+    {
+      "heroId": 114,
+      "hour": 1797883200,
+      "winCount": 173,
+      "matchCount": 341
+    },
+    {
+      "heroId": 119,
+      "hour": 1797883200,
+      "winCount": 44,
+      "matchCount": 103
+    },
+    {
+      "heroId": 120,
+      "hour": 1797883200,
+      "winCount": 23,
+      "matchCount": 51
+    },
+    {
+      "heroId": 121,
+      "hour": 1797883200,
+      "winCount": 94,
+      "matchCount": 181
+    },
+    {
+      "heroId": 123,
+      "hour": 1797883200,
+      "winCount": 175,
+      "matchCount": 407
+    },
+    {
+      "heroId": 126,
+      "hour": 1797883200,
+      "winCount": 211,
+      "matchCount": 445
+    },
+    {
+      "heroId": 128,
+      "hour": 1797883200,
+      "winCount": 182,
+      "matchCount": 436
+    },
+    {
+      "heroId": 129,
+      "hour": 1797883200,
+      "winCount": 124,
+      "matchCount": 295
+    },
+    {
+      "heroId": 131,
+      "hour": 1797883200,
+      "winCount": 96,
+      "matchCount": 187
+    },
+    {
+      "heroId": 135,
+      "hour": 1797883200,
+      "winCount": 125,
+      "matchCount": 281
+    },
+    {
+      "heroId": 136,
+      "hour": 1797883200,
+      "winCount": 116,
+      "matchCount": 220
+    },
+    {
+      "heroId": 137,
+      "hour": 1797883200,
+      "winCount": 77,
+      "matchCount": 133
+    },
+    {
+      "heroId": 138,
+      "hour": 1797883200,
+      "winCount": 135,
+      "matchCount": 306
+    },
+    {
+      "heroId": 145,
+      "hour": 1797883200,
+      "winCount": 146,
+      "matchCount": 324
+    },
+    {
+      "heroId": 150,
+      "hour": 1797883200,
+      "winCount": 407,
+      "matchCount": 825
+    },
+    {
+      "heroId": 155,
+      "hour": 1797883200,
+      "winCount": 78,
+      "matchCount": 165
+    },
+    {
+      "heroId": 1,
+      "hour": 1797886800,
+      "winCount": 256,
+      "matchCount": 537
+    },
+    {
+      "heroId": 2,
+      "hour": 1797886800,
+      "winCount": 481,
+      "matchCount": 1035
+    },
+    {
+      "heroId": 3,
+      "hour": 1797886800,
+      "winCount": 63,
+      "matchCount": 121
+    },
+    {
+      "heroId": 4,
+      "hour": 1797886800,
+      "winCount": 93,
+      "matchCount": 177
+    },
+    {
+      "heroId": 5,
+      "hour": 1797886800,
+      "winCount": 446,
+      "matchCount": 903
+    },
+    {
+      "heroId": 6,
+      "hour": 1797886800,
+      "winCount": 207,
+      "matchCount": 412
+    },
+    {
+      "heroId": 7,
+      "hour": 1797886800,
+      "winCount": 419,
+      "matchCount": 825
+    },
+    {
+      "heroId": 8,
+      "hour": 1797886800,
+      "winCount": 200,
+      "matchCount": 386
+    },
+    {
+      "heroId": 9,
+      "hour": 1797886800,
+      "winCount": 283,
+      "matchCount": 586
+    },
+    {
+      "heroId": 10,
+      "hour": 1797886800,
+      "winCount": 140,
+      "matchCount": 286
+    },
+    {
+      "heroId": 11,
+      "hour": 1797886800,
+      "winCount": 275,
+      "matchCount": 564
+    },
+    {
+      "heroId": 12,
+      "hour": 1797886800,
+      "winCount": 206,
+      "matchCount": 396
+    },
+    {
+      "heroId": 13,
+      "hour": 1797886800,
+      "winCount": 70,
+      "matchCount": 163
+    },
+    {
+      "heroId": 14,
+      "hour": 1797886800,
+      "winCount": 576,
+      "matchCount": 1283
+    },
+    {
+      "heroId": 15,
+      "hour": 1797886800,
+      "winCount": 59,
+      "matchCount": 130
+    },
+    {
+      "heroId": 16,
+      "hour": 1797886800,
+      "winCount": 235,
+      "matchCount": 464
+    },
+    {
+      "heroId": 17,
+      "hour": 1797886800,
+      "winCount": 137,
+      "matchCount": 288
+    },
+    {
+      "heroId": 18,
+      "hour": 1797886800,
+      "winCount": 182,
+      "matchCount": 374
+    },
+    {
+      "heroId": 19,
+      "hour": 1797886800,
+      "winCount": 153,
+      "matchCount": 341
+    },
+    {
+      "heroId": 20,
+      "hour": 1797886800,
+      "winCount": 177,
+      "matchCount": 319
+    },
+    {
+      "heroId": 21,
+      "hour": 1797886800,
+      "winCount": 594,
+      "matchCount": 1230
+    },
+    {
+      "heroId": 22,
+      "hour": 1797886800,
+      "winCount": 190,
+      "matchCount": 382
+    },
+    {
+      "heroId": 23,
+      "hour": 1797886800,
+      "winCount": 350,
+      "matchCount": 784
+    },
+    {
+      "heroId": 25,
+      "hour": 1797886800,
+      "winCount": 382,
+      "matchCount": 863
+    },
+    {
+      "heroId": 26,
+      "hour": 1797886800,
+      "winCount": 430,
+      "matchCount": 845
+    },
+    {
+      "heroId": 27,
+      "hour": 1797886800,
+      "winCount": 268,
+      "matchCount": 492
+    },
+    {
+      "heroId": 28,
+      "hour": 1797886800,
+      "winCount": 90,
+      "matchCount": 206
+    },
+    {
+      "heroId": 29,
+      "hour": 1797886800,
+      "winCount": 117,
+      "matchCount": 273
+    },
+    {
+      "heroId": 30,
+      "hour": 1797886800,
+      "winCount": 318,
+      "matchCount": 610
+    },
+    {
+      "heroId": 31,
+      "hour": 1797886800,
+      "winCount": 220,
+      "matchCount": 410
+    },
+    {
+      "heroId": 32,
+      "hour": 1797886800,
+      "winCount": 197,
+      "matchCount": 362
+    },
+    {
+      "heroId": 33,
+      "hour": 1797886800,
+      "winCount": 67,
+      "matchCount": 144
+    },
+    {
+      "heroId": 34,
+      "hour": 1797886800,
+      "winCount": 96,
+      "matchCount": 221
+    },
+    {
+      "heroId": 35,
+      "hour": 1797886800,
+      "winCount": 628,
+      "matchCount": 1391
+    },
+    {
+      "heroId": 36,
+      "hour": 1797886800,
+      "winCount": 160,
+      "matchCount": 317
+    },
+    {
+      "heroId": 37,
+      "hour": 1797886800,
+      "winCount": 115,
+      "matchCount": 234
+    },
+    {
+      "heroId": 38,
+      "hour": 1797886800,
+      "winCount": 86,
+      "matchCount": 195
+    },
+    {
+      "heroId": 39,
+      "hour": 1797886800,
+      "winCount": 195,
+      "matchCount": 408
+    },
+    {
+      "heroId": 40,
+      "hour": 1797886800,
+      "winCount": 282,
+      "matchCount": 645
+    },
+    {
+      "heroId": 41,
+      "hour": 1797886800,
+      "winCount": 214,
+      "matchCount": 419
+    },
+    {
+      "heroId": 42,
+      "hour": 1797886800,
+      "winCount": 200,
+      "matchCount": 359
+    },
+    {
+      "heroId": 43,
+      "hour": 1797886800,
+      "winCount": 61,
+      "matchCount": 144
+    },
+    {
+      "heroId": 44,
+      "hour": 1797886800,
+      "winCount": 308,
+      "matchCount": 594
+    },
+    {
+      "heroId": 45,
+      "hour": 1797886800,
+      "winCount": 82,
+      "matchCount": 154
+    },
+    {
+      "heroId": 46,
+      "hour": 1797886800,
+      "winCount": 102,
+      "matchCount": 208
+    },
+    {
+      "heroId": 47,
+      "hour": 1797886800,
+      "winCount": 128,
+      "matchCount": 263
+    },
+    {
+      "heroId": 48,
+      "hour": 1797886800,
+      "winCount": 164,
+      "matchCount": 333
+    },
+    {
+      "heroId": 49,
+      "hour": 1797886800,
+      "winCount": 99,
+      "matchCount": 178
+    },
+    {
+      "heroId": 50,
+      "hour": 1797886800,
+      "winCount": 386,
+      "matchCount": 766
+    },
+    {
+      "heroId": 51,
+      "hour": 1797886800,
+      "winCount": 54,
+      "matchCount": 117
+    },
+    {
+      "heroId": 52,
+      "hour": 1797886800,
+      "winCount": 35,
+      "matchCount": 71
+    },
+    {
+      "heroId": 53,
+      "hour": 1797886800,
+      "winCount": 91,
+      "matchCount": 234
+    },
+    {
+      "heroId": 54,
+      "hour": 1797886800,
+      "winCount": 206,
+      "matchCount": 386
+    },
+    {
+      "heroId": 55,
+      "hour": 1797886800,
+      "winCount": 223,
+      "matchCount": 454
+    },
+    {
+      "heroId": 56,
+      "hour": 1797886800,
+      "winCount": 153,
+      "matchCount": 301
+    },
+    {
+      "heroId": 57,
+      "hour": 1797886800,
+      "winCount": 186,
+      "matchCount": 327
+    },
+    {
+      "heroId": 58,
+      "hour": 1797886800,
+      "winCount": 68,
+      "matchCount": 129
+    },
+    {
+      "heroId": 59,
+      "hour": 1797886800,
+      "winCount": 91,
+      "matchCount": 176
+    },
+    {
+      "heroId": 60,
+      "hour": 1797886800,
+      "winCount": 125,
+      "matchCount": 244
+    },
+    {
+      "heroId": 61,
+      "hour": 1797886800,
+      "winCount": 133,
+      "matchCount": 250
+    },
+    {
+      "heroId": 62,
+      "hour": 1797886800,
+      "winCount": 84,
+      "matchCount": 181
+    },
+    {
+      "heroId": 63,
+      "hour": 1797886800,
+      "winCount": 173,
+      "matchCount": 350
+    },
+    {
+      "heroId": 64,
+      "hour": 1797886800,
+      "winCount": 124,
+      "matchCount": 274
+    },
+    {
+      "heroId": 65,
+      "hour": 1797886800,
+      "winCount": 68,
+      "matchCount": 151
+    },
+    {
+      "heroId": 66,
+      "hour": 1797886800,
+      "winCount": 45,
+      "matchCount": 91
+    },
+    {
+      "heroId": 67,
+      "hour": 1797886800,
+      "winCount": 168,
+      "matchCount": 301
+    },
+    {
+      "heroId": 68,
+      "hour": 1797886800,
+      "winCount": 203,
+      "matchCount": 392
+    },
+    {
+      "heroId": 69,
+      "hour": 1797886800,
+      "winCount": 70,
+      "matchCount": 149
+    },
+    {
+      "heroId": 70,
+      "hour": 1797886800,
+      "winCount": 288,
+      "matchCount": 595
+    },
+    {
+      "heroId": 71,
+      "hour": 1797886800,
+      "winCount": 396,
+      "matchCount": 955
+    },
+    {
+      "heroId": 72,
+      "hour": 1797886800,
+      "winCount": 296,
+      "matchCount": 685
+    },
+    {
+      "heroId": 73,
+      "hour": 1797886800,
+      "winCount": 73,
+      "matchCount": 146
+    },
+    {
+      "heroId": 74,
+      "hour": 1797886800,
+      "winCount": 505,
+      "matchCount": 1131
+    },
+    {
+      "heroId": 75,
+      "hour": 1797886800,
+      "winCount": 207,
+      "matchCount": 367
+    },
+    {
+      "heroId": 76,
+      "hour": 1797886800,
+      "winCount": 57,
+      "matchCount": 138
+    },
+    {
+      "heroId": 77,
+      "hour": 1797886800,
+      "winCount": 100,
+      "matchCount": 180
+    },
+    {
+      "heroId": 78,
+      "hour": 1797886800,
+      "winCount": 49,
+      "matchCount": 95
+    },
+    {
+      "heroId": 79,
+      "hour": 1797886800,
+      "winCount": 90,
+      "matchCount": 186
+    },
+    {
+      "heroId": 80,
+      "hour": 1797886800,
+      "winCount": 21,
+      "matchCount": 48
+    },
+    {
+      "heroId": 81,
+      "hour": 1797886800,
+      "winCount": 57,
+      "matchCount": 115
+    },
+    {
+      "heroId": 82,
+      "hour": 1797886800,
+      "winCount": 44,
+      "matchCount": 102
+    },
+    {
+      "heroId": 83,
+      "hour": 1797886800,
+      "winCount": 24,
+      "matchCount": 56
+    },
+    {
+      "heroId": 84,
+      "hour": 1797886800,
+      "winCount": 272,
+      "matchCount": 539
+    },
+    {
+      "heroId": 85,
+      "hour": 1797886800,
+      "winCount": 168,
+      "matchCount": 318
+    },
+    {
+      "heroId": 86,
+      "hour": 1797886800,
+      "winCount": 341,
+      "matchCount": 703
+    },
+    {
+      "heroId": 87,
+      "hour": 1797886800,
+      "winCount": 150,
+      "matchCount": 303
+    },
+    {
+      "heroId": 88,
+      "hour": 1797886800,
+      "winCount": 134,
+      "matchCount": 259
+    },
+    {
+      "heroId": 89,
+      "hour": 1797886800,
+      "winCount": 32,
+      "matchCount": 72
+    },
+    {
+      "heroId": 90,
+      "hour": 1797886800,
+      "winCount": 245,
+      "matchCount": 484
+    },
+    {
+      "heroId": 91,
+      "hour": 1797886800,
+      "winCount": 87,
+      "matchCount": 185
+    },
+    {
+      "heroId": 92,
+      "hour": 1797886800,
+      "winCount": 54,
+      "matchCount": 99
+    },
+    {
+      "heroId": 93,
+      "hour": 1797886800,
+      "winCount": 206,
+      "matchCount": 407
+    },
+    {
+      "heroId": 94,
+      "hour": 1797886800,
+      "winCount": 33,
+      "matchCount": 72
+    },
+    {
+      "heroId": 95,
+      "hour": 1797886800,
+      "winCount": 294,
+      "matchCount": 536
+    },
+    {
+      "heroId": 96,
+      "hour": 1797886800,
+      "winCount": 50,
+      "matchCount": 92
+    },
+    {
+      "heroId": 97,
+      "hour": 1797886800,
+      "winCount": 298,
+      "matchCount": 599
+    },
+    {
+      "heroId": 98,
+      "hour": 1797886800,
+      "winCount": 313,
+      "matchCount": 647
+    },
+    {
+      "heroId": 99,
+      "hour": 1797886800,
+      "winCount": 150,
+      "matchCount": 271
+    },
+    {
+      "heroId": 100,
+      "hour": 1797886800,
+      "winCount": 101,
+      "matchCount": 213
+    },
+    {
+      "heroId": 101,
+      "hour": 1797886800,
+      "winCount": 219,
+      "matchCount": 427
+    },
+    {
+      "heroId": 102,
+      "hour": 1797886800,
+      "winCount": 255,
+      "matchCount": 450
+    },
+    {
+      "heroId": 103,
+      "hour": 1797886800,
+      "winCount": 49,
+      "matchCount": 89
+    },
+    {
+      "heroId": 104,
+      "hour": 1797886800,
+      "winCount": 648,
+      "matchCount": 1177
+    },
+    {
+      "heroId": 105,
+      "hour": 1797886800,
+      "winCount": 302,
+      "matchCount": 649
+    },
+    {
+      "heroId": 106,
+      "hour": 1797886800,
+      "winCount": 73,
+      "matchCount": 154
+    },
+    {
+      "heroId": 107,
+      "hour": 1797886800,
+      "winCount": 41,
+      "matchCount": 101
+    },
+    {
+      "heroId": 108,
+      "hour": 1797886800,
+      "winCount": 56,
+      "matchCount": 108
+    },
+    {
+      "heroId": 109,
+      "hour": 1797886800,
+      "winCount": 70,
+      "matchCount": 146
+    },
+    {
+      "heroId": 110,
+      "hour": 1797886800,
+      "winCount": 59,
+      "matchCount": 131
+    },
+    {
+      "heroId": 111,
+      "hour": 1797886800,
+      "winCount": 244,
+      "matchCount": 449
+    },
+    {
+      "heroId": 112,
+      "hour": 1797886800,
+      "winCount": 112,
+      "matchCount": 185
+    },
+    {
+      "heroId": 113,
+      "hour": 1797886800,
+      "winCount": 296,
+      "matchCount": 607
+    },
+    {
+      "heroId": 114,
+      "hour": 1797886800,
+      "winCount": 306,
+      "matchCount": 621
+    },
+    {
+      "heroId": 119,
+      "hour": 1797886800,
+      "winCount": 127,
+      "matchCount": 256
+    },
+    {
+      "heroId": 120,
+      "hour": 1797886800,
+      "winCount": 44,
+      "matchCount": 97
+    },
+    {
+      "heroId": 121,
+      "hour": 1797886800,
+      "winCount": 165,
+      "matchCount": 335
+    },
+    {
+      "heroId": 123,
+      "hour": 1797886800,
+      "winCount": 378,
+      "matchCount": 860
+    },
+    {
+      "heroId": 126,
+      "hour": 1797886800,
+      "winCount": 484,
+      "matchCount": 971
+    },
+    {
+      "heroId": 128,
+      "hour": 1797886800,
+      "winCount": 391,
+      "matchCount": 886
+    },
+    {
+      "heroId": 129,
+      "hour": 1797886800,
+      "winCount": 307,
+      "matchCount": 670
+    },
+    {
+      "heroId": 131,
+      "hour": 1797886800,
+      "winCount": 201,
+      "matchCount": 389
+    },
+    {
+      "heroId": 135,
+      "hour": 1797886800,
+      "winCount": 310,
+      "matchCount": 638
+    },
+    {
+      "heroId": 136,
+      "hour": 1797886800,
+      "winCount": 283,
+      "matchCount": 549
+    },
+    {
+      "heroId": 137,
+      "hour": 1797886800,
+      "winCount": 175,
+      "matchCount": 321
+    },
+    {
+      "heroId": 138,
+      "hour": 1797886800,
+      "winCount": 266,
+      "matchCount": 602
+    },
+    {
+      "heroId": 145,
+      "hour": 1797886800,
+      "winCount": 325,
+      "matchCount": 757
+    },
+    {
+      "heroId": 150,
+      "hour": 1797886800,
+      "winCount": 927,
+      "matchCount": 1836
+    },
+    {
+      "heroId": 155,
+      "hour": 1797886800,
+      "winCount": 201,
+      "matchCount": 359
+    },
+    {
+      "heroId": 1,
+      "hour": 1797890400,
+      "winCount": 225,
+      "matchCount": 481
+    },
+    {
+      "heroId": 2,
+      "hour": 1797890400,
+      "winCount": 448,
+      "matchCount": 927
+    },
+    {
+      "heroId": 3,
+      "hour": 1797890400,
+      "winCount": 48,
+      "matchCount": 103
+    },
+    {
+      "heroId": 4,
+      "hour": 1797890400,
+      "winCount": 84,
+      "matchCount": 152
+    },
+    {
+      "heroId": 5,
+      "hour": 1797890400,
+      "winCount": 338,
+      "matchCount": 732
+    },
+    {
+      "heroId": 6,
+      "hour": 1797890400,
+      "winCount": 180,
+      "matchCount": 379
+    },
+    {
+      "heroId": 7,
+      "hour": 1797890400,
+      "winCount": 327,
+      "matchCount": 666
+    },
+    {
+      "heroId": 8,
+      "hour": 1797890400,
+      "winCount": 168,
+      "matchCount": 312
+    },
+    {
+      "heroId": 9,
+      "hour": 1797890400,
+      "winCount": 242,
+      "matchCount": 503
+    },
+    {
+      "heroId": 10,
+      "hour": 1797890400,
+      "winCount": 103,
+      "matchCount": 206
+    },
+    {
+      "heroId": 11,
+      "hour": 1797890400,
+      "winCount": 222,
+      "matchCount": 477
+    },
+    {
+      "heroId": 12,
+      "hour": 1797890400,
+      "winCount": 145,
+      "matchCount": 290
+    },
+    {
+      "heroId": 13,
+      "hour": 1797890400,
+      "winCount": 67,
+      "matchCount": 130
+    },
+    {
+      "heroId": 14,
+      "hour": 1797890400,
+      "winCount": 472,
+      "matchCount": 1039
+    },
+    {
+      "heroId": 15,
+      "hour": 1797890400,
+      "winCount": 54,
+      "matchCount": 109
+    },
+    {
+      "heroId": 16,
+      "hour": 1797890400,
+      "winCount": 185,
+      "matchCount": 374
+    },
+    {
+      "heroId": 17,
+      "hour": 1797890400,
+      "winCount": 112,
+      "matchCount": 258
+    },
+    {
+      "heroId": 18,
+      "hour": 1797890400,
+      "winCount": 156,
+      "matchCount": 322
+    },
+    {
+      "heroId": 19,
+      "hour": 1797890400,
+      "winCount": 124,
+      "matchCount": 290
+    },
+    {
+      "heroId": 20,
+      "hour": 1797890400,
+      "winCount": 146,
+      "matchCount": 262
+    },
+    {
+      "heroId": 21,
+      "hour": 1797890400,
+      "winCount": 491,
+      "matchCount": 1054
+    },
+    {
+      "heroId": 22,
+      "hour": 1797890400,
+      "winCount": 164,
+      "matchCount": 324
+    },
+    {
+      "heroId": 23,
+      "hour": 1797890400,
+      "winCount": 316,
+      "matchCount": 702
+    },
+    {
+      "heroId": 25,
+      "hour": 1797890400,
+      "winCount": 325,
+      "matchCount": 750
+    },
+    {
+      "heroId": 26,
+      "hour": 1797890400,
+      "winCount": 338,
+      "matchCount": 679
+    },
+    {
+      "heroId": 27,
+      "hour": 1797890400,
+      "winCount": 241,
+      "matchCount": 426
+    },
+    {
+      "heroId": 28,
+      "hour": 1797890400,
+      "winCount": 88,
+      "matchCount": 148
+    },
+    {
+      "heroId": 29,
+      "hour": 1797890400,
+      "winCount": 103,
+      "matchCount": 218
+    },
+    {
+      "heroId": 30,
+      "hour": 1797890400,
+      "winCount": 285,
+      "matchCount": 555
+    },
+    {
+      "heroId": 31,
+      "hour": 1797890400,
+      "winCount": 178,
+      "matchCount": 326
+    },
+    {
+      "heroId": 32,
+      "hour": 1797890400,
+      "winCount": 188,
+      "matchCount": 323
+    },
+    {
+      "heroId": 33,
+      "hour": 1797890400,
+      "winCount": 72,
+      "matchCount": 142
+    },
+    {
+      "heroId": 34,
+      "hour": 1797890400,
+      "winCount": 69,
+      "matchCount": 160
+    },
+    {
+      "heroId": 35,
+      "hour": 1797890400,
+      "winCount": 534,
+      "matchCount": 1175
+    },
+    {
+      "heroId": 36,
+      "hour": 1797890400,
+      "winCount": 133,
+      "matchCount": 283
+    },
+    {
+      "heroId": 37,
+      "hour": 1797890400,
+      "winCount": 108,
+      "matchCount": 195
+    },
+    {
+      "heroId": 38,
+      "hour": 1797890400,
+      "winCount": 95,
+      "matchCount": 188
+    },
+    {
+      "heroId": 39,
+      "hour": 1797890400,
+      "winCount": 165,
+      "matchCount": 309
+    },
+    {
+      "heroId": 40,
+      "hour": 1797890400,
+      "winCount": 255,
+      "matchCount": 566
+    },
+    {
+      "heroId": 41,
+      "hour": 1797890400,
+      "winCount": 180,
+      "matchCount": 350
+    },
+    {
+      "heroId": 42,
+      "hour": 1797890400,
+      "winCount": 174,
+      "matchCount": 343
+    },
+    {
+      "heroId": 43,
+      "hour": 1797890400,
+      "winCount": 48,
+      "matchCount": 109
+    },
+    {
+      "heroId": 44,
+      "hour": 1797890400,
+      "winCount": 262,
+      "matchCount": 479
+    },
+    {
+      "heroId": 45,
+      "hour": 1797890400,
+      "winCount": 56,
+      "matchCount": 148
+    },
+    {
+      "heroId": 46,
+      "hour": 1797890400,
+      "winCount": 65,
+      "matchCount": 172
+    },
+    {
+      "heroId": 47,
+      "hour": 1797890400,
+      "winCount": 111,
+      "matchCount": 230
+    },
+    {
+      "heroId": 48,
+      "hour": 1797890400,
+      "winCount": 131,
+      "matchCount": 276
+    },
+    {
+      "heroId": 49,
+      "hour": 1797890400,
+      "winCount": 91,
+      "matchCount": 180
+    },
+    {
+      "heroId": 50,
+      "hour": 1797890400,
+      "winCount": 327,
+      "matchCount": 635
+    },
+    {
+      "heroId": 51,
+      "hour": 1797890400,
+      "winCount": 36,
+      "matchCount": 71
+    },
+    {
+      "heroId": 52,
+      "hour": 1797890400,
+      "winCount": 26,
+      "matchCount": 49
+    },
+    {
+      "heroId": 53,
+      "hour": 1797890400,
+      "winCount": 101,
+      "matchCount": 233
+    },
+    {
+      "heroId": 54,
+      "hour": 1797890400,
+      "winCount": 176,
+      "matchCount": 322
+    },
+    {
+      "heroId": 55,
+      "hour": 1797890400,
+      "winCount": 210,
+      "matchCount": 418
+    },
+    {
+      "heroId": 56,
+      "hour": 1797890400,
+      "winCount": 140,
+      "matchCount": 253
+    },
+    {
+      "heroId": 57,
+      "hour": 1797890400,
+      "winCount": 174,
+      "matchCount": 287
+    },
+    {
+      "heroId": 58,
+      "hour": 1797890400,
+      "winCount": 65,
+      "matchCount": 123
+    },
+    {
+      "heroId": 59,
+      "hour": 1797890400,
+      "winCount": 65,
+      "matchCount": 146
+    },
+    {
+      "heroId": 60,
+      "hour": 1797890400,
+      "winCount": 129,
+      "matchCount": 216
+    },
+    {
+      "heroId": 61,
+      "hour": 1797890400,
+      "winCount": 102,
+      "matchCount": 203
+    },
+    {
+      "heroId": 62,
+      "hour": 1797890400,
+      "winCount": 66,
+      "matchCount": 139
+    },
+    {
+      "heroId": 63,
+      "hour": 1797890400,
+      "winCount": 136,
+      "matchCount": 292
+    },
+    {
+      "heroId": 64,
+      "hour": 1797890400,
+      "winCount": 110,
+      "matchCount": 221
+    },
+    {
+      "heroId": 65,
+      "hour": 1797890400,
+      "winCount": 71,
+      "matchCount": 148
+    },
+    {
+      "heroId": 66,
+      "hour": 1797890400,
+      "winCount": 41,
+      "matchCount": 72
+    },
+    {
+      "heroId": 67,
+      "hour": 1797890400,
+      "winCount": 124,
+      "matchCount": 239
+    },
+    {
+      "heroId": 68,
+      "hour": 1797890400,
+      "winCount": 171,
+      "matchCount": 327
+    },
+    {
+      "heroId": 69,
+      "hour": 1797890400,
+      "winCount": 67,
+      "matchCount": 129
+    },
+    {
+      "heroId": 70,
+      "hour": 1797890400,
+      "winCount": 254,
+      "matchCount": 559
+    },
+    {
+      "heroId": 71,
+      "hour": 1797890400,
+      "winCount": 371,
+      "matchCount": 839
+    },
+    {
+      "heroId": 72,
+      "hour": 1797890400,
+      "winCount": 249,
+      "matchCount": 606
+    },
+    {
+      "heroId": 73,
+      "hour": 1797890400,
+      "winCount": 59,
+      "matchCount": 123
+    },
+    {
+      "heroId": 74,
+      "hour": 1797890400,
+      "winCount": 480,
+      "matchCount": 1072
+    },
+    {
+      "heroId": 75,
+      "hour": 1797890400,
+      "winCount": 147,
+      "matchCount": 274
+    },
+    {
+      "heroId": 76,
+      "hour": 1797890400,
+      "winCount": 73,
+      "matchCount": 131
+    },
+    {
+      "heroId": 77,
+      "hour": 1797890400,
+      "winCount": 75,
+      "matchCount": 144
+    },
+    {
+      "heroId": 78,
+      "hour": 1797890400,
+      "winCount": 37,
+      "matchCount": 67
+    },
+    {
+      "heroId": 79,
+      "hour": 1797890400,
+      "winCount": 69,
+      "matchCount": 141
+    },
+    {
+      "heroId": 80,
+      "hour": 1797890400,
+      "winCount": 23,
+      "matchCount": 55
+    },
+    {
+      "heroId": 81,
+      "hour": 1797890400,
+      "winCount": 53,
+      "matchCount": 103
+    },
+    {
+      "heroId": 82,
+      "hour": 1797890400,
+      "winCount": 53,
+      "matchCount": 87
+    },
+    {
+      "heroId": 83,
+      "hour": 1797890400,
+      "winCount": 28,
+      "matchCount": 48
+    },
+    {
+      "heroId": 84,
+      "hour": 1797890400,
+      "winCount": 236,
+      "matchCount": 453
+    },
+    {
+      "heroId": 85,
+      "hour": 1797890400,
+      "winCount": 131,
+      "matchCount": 261
+    },
+    {
+      "heroId": 86,
+      "hour": 1797890400,
+      "winCount": 304,
+      "matchCount": 636
+    },
+    {
+      "heroId": 87,
+      "hour": 1797890400,
+      "winCount": 104,
+      "matchCount": 240
+    },
+    {
+      "heroId": 88,
+      "hour": 1797890400,
+      "winCount": 116,
+      "matchCount": 216
+    },
+    {
+      "heroId": 89,
+      "hour": 1797890400,
+      "winCount": 26,
+      "matchCount": 66
+    },
+    {
+      "heroId": 90,
+      "hour": 1797890400,
+      "winCount": 185,
+      "matchCount": 393
+    },
+    {
+      "heroId": 91,
+      "hour": 1797890400,
+      "winCount": 79,
+      "matchCount": 159
+    },
+    {
+      "heroId": 92,
+      "hour": 1797890400,
+      "winCount": 45,
+      "matchCount": 79
+    },
+    {
+      "heroId": 93,
+      "hour": 1797890400,
+      "winCount": 183,
+      "matchCount": 369
+    },
+    {
+      "heroId": 94,
+      "hour": 1797890400,
+      "winCount": 29,
+      "matchCount": 54
+    },
+    {
+      "heroId": 95,
+      "hour": 1797890400,
+      "winCount": 237,
+      "matchCount": 495
+    },
+    {
+      "heroId": 96,
+      "hour": 1797890400,
+      "winCount": 36,
+      "matchCount": 92
+    },
+    {
+      "heroId": 97,
+      "hour": 1797890400,
+      "winCount": 248,
+      "matchCount": 517
+    },
+    {
+      "heroId": 98,
+      "hour": 1797890400,
+      "winCount": 262,
+      "matchCount": 548
+    },
+    {
+      "heroId": 99,
+      "hour": 1797890400,
+      "winCount": 120,
+      "matchCount": 224
+    },
+    {
+      "heroId": 100,
+      "hour": 1797890400,
+      "winCount": 75,
+      "matchCount": 163
+    },
+    {
+      "heroId": 101,
+      "hour": 1797890400,
+      "winCount": 192,
+      "matchCount": 363
+    },
+    {
+      "heroId": 102,
+      "hour": 1797890400,
+      "winCount": 211,
+      "matchCount": 370
+    },
+    {
+      "heroId": 103,
+      "hour": 1797890400,
+      "winCount": 33,
+      "matchCount": 62
+    },
+    {
+      "heroId": 104,
+      "hour": 1797890400,
+      "winCount": 549,
+      "matchCount": 1088
+    },
+    {
+      "heroId": 105,
+      "hour": 1797890400,
+      "winCount": 266,
+      "matchCount": 570
+    },
+    {
+      "heroId": 106,
+      "hour": 1797890400,
+      "winCount": 62,
+      "matchCount": 151
+    },
+    {
+      "heroId": 107,
+      "hour": 1797890400,
+      "winCount": 40,
+      "matchCount": 93
+    },
+    {
+      "heroId": 108,
+      "hour": 1797890400,
+      "winCount": 45,
+      "matchCount": 83
+    },
+    {
+      "heroId": 109,
+      "hour": 1797890400,
+      "winCount": 54,
+      "matchCount": 120
+    },
+    {
+      "heroId": 110,
+      "hour": 1797890400,
+      "winCount": 65,
+      "matchCount": 131
+    },
+    {
+      "heroId": 111,
+      "hour": 1797890400,
+      "winCount": 203,
+      "matchCount": 397
+    },
+    {
+      "heroId": 112,
+      "hour": 1797890400,
+      "winCount": 87,
+      "matchCount": 175
+    },
+    {
+      "heroId": 113,
+      "hour": 1797890400,
+      "winCount": 268,
+      "matchCount": 555
+    },
+    {
+      "heroId": 114,
+      "hour": 1797890400,
+      "winCount": 276,
+      "matchCount": 528
+    },
+    {
+      "heroId": 119,
+      "hour": 1797890400,
+      "winCount": 111,
+      "matchCount": 226
+    },
+    {
+      "heroId": 120,
+      "hour": 1797890400,
+      "winCount": 48,
+      "matchCount": 105
+    },
+    {
+      "heroId": 121,
+      "hour": 1797890400,
+      "winCount": 165,
+      "matchCount": 291
+    },
+    {
+      "heroId": 123,
+      "hour": 1797890400,
+      "winCount": 375,
+      "matchCount": 803
+    },
+    {
+      "heroId": 126,
+      "hour": 1797890400,
+      "winCount": 411,
+      "matchCount": 806
+    },
+    {
+      "heroId": 128,
+      "hour": 1797890400,
+      "winCount": 321,
+      "matchCount": 736
+    },
+    {
+      "heroId": 129,
+      "hour": 1797890400,
+      "winCount": 262,
+      "matchCount": 516
+    },
+    {
+      "heroId": 131,
+      "hour": 1797890400,
+      "winCount": 172,
+      "matchCount": 354
+    },
+    {
+      "heroId": 135,
+      "hour": 1797890400,
+      "winCount": 270,
+      "matchCount": 573
+    },
+    {
+      "heroId": 136,
+      "hour": 1797890400,
+      "winCount": 226,
+      "matchCount": 480
+    },
+    {
+      "heroId": 137,
+      "hour": 1797890400,
+      "winCount": 134,
+      "matchCount": 250
+    },
+    {
+      "heroId": 138,
+      "hour": 1797890400,
+      "winCount": 250,
+      "matchCount": 534
+    },
+    {
+      "heroId": 145,
+      "hour": 1797890400,
+      "winCount": 308,
+      "matchCount": 675
+    },
+    {
+      "heroId": 150,
+      "hour": 1797890400,
+      "winCount": 777,
+      "matchCount": 1579
+    },
+    {
+      "heroId": 155,
+      "hour": 1797890400,
+      "winCount": 168,
+      "matchCount": 317
+    },
+    {
+      "heroId": 1,
+      "hour": 1797894000,
+      "winCount": 14,
+      "matchCount": 34
+    },
+    {
+      "heroId": 2,
+      "hour": 1797894000,
+      "winCount": 37,
+      "matchCount": 79
+    },
+    {
+      "heroId": 3,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 8
+    },
+    {
+      "heroId": 4,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 11
+    },
+    {
+      "heroId": 5,
+      "hour": 1797894000,
+      "winCount": 41,
+      "matchCount": 77
+    },
+    {
+      "heroId": 6,
+      "hour": 1797894000,
+      "winCount": 12,
+      "matchCount": 27
+    },
+    {
+      "heroId": 7,
+      "hour": 1797894000,
+      "winCount": 25,
+      "matchCount": 51
+    },
+    {
+      "heroId": 8,
+      "hour": 1797894000,
+      "winCount": 14,
+      "matchCount": 26
+    },
+    {
+      "heroId": 9,
+      "hour": 1797894000,
+      "winCount": 21,
+      "matchCount": 46
+    },
+    {
+      "heroId": 10,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 19
+    },
+    {
+      "heroId": 11,
+      "hour": 1797894000,
+      "winCount": 15,
+      "matchCount": 39
+    },
+    {
+      "heroId": 12,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 23
+    },
+    {
+      "heroId": 13,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 14
+    },
+    {
+      "heroId": 14,
+      "hour": 1797894000,
+      "winCount": 42,
+      "matchCount": 83
+    },
+    {
+      "heroId": 15,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 7
+    },
+    {
+      "heroId": 16,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 23
+    },
+    {
+      "heroId": 17,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 18
+    },
+    {
+      "heroId": 18,
+      "hour": 1797894000,
+      "winCount": 14,
+      "matchCount": 28
+    },
+    {
+      "heroId": 19,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 21
+    },
+    {
+      "heroId": 20,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 11
+    },
+    {
+      "heroId": 21,
+      "hour": 1797894000,
+      "winCount": 40,
+      "matchCount": 86
+    },
+    {
+      "heroId": 22,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 20
+    },
+    {
+      "heroId": 23,
+      "hour": 1797894000,
+      "winCount": 28,
+      "matchCount": 69
+    },
+    {
+      "heroId": 25,
+      "hour": 1797894000,
+      "winCount": 36,
+      "matchCount": 77
+    },
+    {
+      "heroId": 26,
+      "hour": 1797894000,
+      "winCount": 30,
+      "matchCount": 49
+    },
+    {
+      "heroId": 27,
+      "hour": 1797894000,
+      "winCount": 14,
+      "matchCount": 34
+    },
+    {
+      "heroId": 28,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 7
+    },
+    {
+      "heroId": 29,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 10
+    },
+    {
+      "heroId": 30,
+      "hour": 1797894000,
+      "winCount": 15,
+      "matchCount": 35
+    },
+    {
+      "heroId": 31,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 16
+    },
+    {
+      "heroId": 32,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 20
+    },
+    {
+      "heroId": 33,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 9
+    },
+    {
+      "heroId": 34,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 15
+    },
+    {
+      "heroId": 35,
+      "hour": 1797894000,
+      "winCount": 45,
+      "matchCount": 92
+    },
+    {
+      "heroId": 36,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 20
+    },
+    {
+      "heroId": 37,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 16
+    },
+    {
+      "heroId": 38,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 9
+    },
+    {
+      "heroId": 39,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 20
+    },
+    {
+      "heroId": 40,
+      "hour": 1797894000,
+      "winCount": 27,
+      "matchCount": 53
+    },
+    {
+      "heroId": 41,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 24
+    },
+    {
+      "heroId": 42,
+      "hour": 1797894000,
+      "winCount": 9,
+      "matchCount": 16
+    },
+    {
+      "heroId": 43,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 9
+    },
+    {
+      "heroId": 44,
+      "hour": 1797894000,
+      "winCount": 19,
+      "matchCount": 36
+    },
+    {
+      "heroId": 45,
+      "hour": 1797894000,
+      "winCount": 3,
+      "matchCount": 9
+    },
+    {
+      "heroId": 46,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 16
+    },
+    {
+      "heroId": 47,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 22
+    },
+    {
+      "heroId": 48,
+      "hour": 1797894000,
+      "winCount": 12,
+      "matchCount": 21
+    },
+    {
+      "heroId": 49,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 7
+    },
+    {
+      "heroId": 50,
+      "hour": 1797894000,
+      "winCount": 25,
+      "matchCount": 48
+    },
+    {
+      "heroId": 51,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 7
+    },
+    {
+      "heroId": 52,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 7
+    },
+    {
+      "heroId": 53,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 16
+    },
+    {
+      "heroId": 54,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 13
+    },
+    {
+      "heroId": 55,
+      "hour": 1797894000,
+      "winCount": 22,
+      "matchCount": 42
+    },
+    {
+      "heroId": 56,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 15
+    },
+    {
+      "heroId": 57,
+      "hour": 1797894000,
+      "winCount": 12,
+      "matchCount": 17
+    },
+    {
+      "heroId": 58,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 10
+    },
+    {
+      "heroId": 59,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 12
+    },
+    {
+      "heroId": 60,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 13
+    },
+    {
+      "heroId": 61,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 16
+    },
+    {
+      "heroId": 62,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 11
+    },
+    {
+      "heroId": 63,
+      "hour": 1797894000,
+      "winCount": 15,
+      "matchCount": 20
+    },
+    {
+      "heroId": 64,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 15
+    },
+    {
+      "heroId": 65,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 11
+    },
+    {
+      "heroId": 66,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 5
+    },
+    {
+      "heroId": 67,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 7
+    },
+    {
+      "heroId": 68,
+      "hour": 1797894000,
+      "winCount": 16,
+      "matchCount": 22
+    },
+    {
+      "heroId": 69,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 10
+    },
+    {
+      "heroId": 70,
+      "hour": 1797894000,
+      "winCount": 12,
+      "matchCount": 32
+    },
+    {
+      "heroId": 71,
+      "hour": 1797894000,
+      "winCount": 32,
+      "matchCount": 71
+    },
+    {
+      "heroId": 72,
+      "hour": 1797894000,
+      "winCount": 32,
+      "matchCount": 62
+    },
+    {
+      "heroId": 73,
+      "hour": 1797894000,
+      "winCount": 3,
+      "matchCount": 8
+    },
+    {
+      "heroId": 74,
+      "hour": 1797894000,
+      "winCount": 39,
+      "matchCount": 90
+    },
+    {
+      "heroId": 75,
+      "hour": 1797894000,
+      "winCount": 9,
+      "matchCount": 22
+    },
+    {
+      "heroId": 76,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 7
+    },
+    {
+      "heroId": 77,
+      "hour": 1797894000,
+      "winCount": 7,
+      "matchCount": 14
+    },
+    {
+      "heroId": 78,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 9
+    },
+    {
+      "heroId": 79,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 6
+    },
+    {
+      "heroId": 80,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 3
+    },
+    {
+      "heroId": 81,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 4
+    },
+    {
+      "heroId": 82,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 2
+    },
+    {
+      "heroId": 83,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 1
+    },
+    {
+      "heroId": 84,
+      "hour": 1797894000,
+      "winCount": 16,
+      "matchCount": 29
+    },
+    {
+      "heroId": 85,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 20
+    },
+    {
+      "heroId": 86,
+      "hour": 1797894000,
+      "winCount": 25,
+      "matchCount": 54
+    },
+    {
+      "heroId": 87,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 17
+    },
+    {
+      "heroId": 88,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 16
+    },
+    {
+      "heroId": 89,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 2
+    },
+    {
+      "heroId": 90,
+      "hour": 1797894000,
+      "winCount": 18,
+      "matchCount": 33
+    },
+    {
+      "heroId": 91,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 10
+    },
+    {
+      "heroId": 92,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 6
+    },
+    {
+      "heroId": 93,
+      "hour": 1797894000,
+      "winCount": 12,
+      "matchCount": 27
+    },
+    {
+      "heroId": 94,
+      "hour": 1797894000,
+      "winCount": 3,
+      "matchCount": 6
+    },
+    {
+      "heroId": 95,
+      "hour": 1797894000,
+      "winCount": 21,
+      "matchCount": 53
+    },
+    {
+      "heroId": 96,
+      "hour": 1797894000,
+      "winCount": 0,
+      "matchCount": 2
+    },
+    {
+      "heroId": 97,
+      "hour": 1797894000,
+      "winCount": 19,
+      "matchCount": 35
+    },
+    {
+      "heroId": 98,
+      "hour": 1797894000,
+      "winCount": 25,
+      "matchCount": 47
+    },
+    {
+      "heroId": 99,
+      "hour": 1797894000,
+      "winCount": 10,
+      "matchCount": 21
+    },
+    {
+      "heroId": 100,
+      "hour": 1797894000,
+      "winCount": 4,
+      "matchCount": 11
+    },
+    {
+      "heroId": 101,
+      "hour": 1797894000,
+      "winCount": 19,
+      "matchCount": 29
+    },
+    {
+      "heroId": 102,
+      "hour": 1797894000,
+      "winCount": 21,
+      "matchCount": 40
+    },
+    {
+      "heroId": 103,
+      "hour": 1797894000,
+      "winCount": 1,
+      "matchCount": 3
+    },
+    {
+      "heroId": 104,
+      "hour": 1797894000,
+      "winCount": 59,
+      "matchCount": 114
+    },
+    {
+      "heroId": 105,
+      "hour": 1797894000,
+      "winCount": 22,
+      "matchCount": 48
+    },
+    {
+      "heroId": 106,
+      "hour": 1797894000,
+      "winCount": 5,
+      "matchCount": 12
+    },
+    {
+      "heroId": 107,
+      "hour": 1797894000,
+      "winCount": 3,
+      "matchCount": 5
+    },
+    {
+      "heroId": 108,
+      "hour": 1797894000,
+      "winCount": 0,
+      "matchCount": 1
+    },
+    {
+      "heroId": 109,
+      "hour": 1797894000,
+      "winCount": 6,
+      "matchCount": 8
+    },
+    {
+      "heroId": 110,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 4
+    },
+    {
+      "heroId": 111,
+      "hour": 1797894000,
+      "winCount": 19,
+      "matchCount": 37
+    },
+    {
+      "heroId": 112,
+      "hour": 1797894000,
+      "winCount": 3,
+      "matchCount": 9
+    },
+    {
+      "heroId": 113,
+      "hour": 1797894000,
+      "winCount": 22,
+      "matchCount": 42
+    },
+    {
+      "heroId": 114,
+      "hour": 1797894000,
+      "winCount": 23,
+      "matchCount": 40
+    },
+    {
+      "heroId": 119,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 6
+    },
+    {
+      "heroId": 120,
+      "hour": 1797894000,
+      "winCount": 2,
+      "matchCount": 7
+    },
+    {
+      "heroId": 121,
+      "hour": 1797894000,
+      "winCount": 8,
+      "matchCount": 17
+    },
+    {
+      "heroId": 123,
+      "hour": 1797894000,
+      "winCount": 29,
+      "matchCount": 58
+    },
+    {
+      "heroId": 126,
+      "hour": 1797894000,
+      "winCount": 43,
+      "matchCount": 74
+    },
+    {
+      "heroId": 128,
+      "hour": 1797894000,
+      "winCount": 31,
+      "matchCount": 61
+    },
+    {
+      "heroId": 129,
+      "hour": 1797894000,
+      "winCount": 21,
+      "matchCount": 54
+    },
+    {
+      "heroId": 131,
+      "hour": 1797894000,
+      "winCount": 11,
+      "matchCount": 24
+    },
+    {
+      "heroId": 135,
+      "hour": 1797894000,
+      "winCount": 21,
+      "matchCount": 43
+    },
+    {
+      "heroId": 136,
+      "hour": 1797894000,
+      "winCount": 27,
+      "matchCount": 56
+    },
+    {
+      "heroId": 137,
+      "hour": 1797894000,
+      "winCount": 9,
+      "matchCount": 19
+    },
+    {
+      "heroId": 138,
+      "hour": 1797894000,
+      "winCount": 28,
+      "matchCount": 58
+    },
+    {
+      "heroId": 145,
+      "hour": 1797894000,
+      "winCount": 22,
+      "matchCount": 52
+    },
+    {
+      "heroId": 150,
+      "hour": 1797894000,
+      "winCount": 67,
+      "matchCount": 125
+    },
+    {
+      "heroId": 155,
+      "hour": 1797894000,
+      "winCount": 15,
+      "matchCount": 29
     }
   ]
 }
